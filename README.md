@@ -2,8 +2,6 @@
 
 A course advisor for the Faculty of Computers and Data Science, Alexandria University. It builds a knowledge base from the faculty bylaw, retrieves evidence for a student's profile, checks registration rules in Python, and uses a language model to explain the result.
 
-**Author** : Maram Mohamed , marammohamedhanafy@gmail.com
-
 ## How it works
 
 1. **Parse and clean:** extract the Arabic regulations, course tables and course descriptions from the PDF.
