@@ -1,0 +1,138 @@
+{
+  "rules": [
+    {
+      "id": "load_regular",
+      "article": 10,
+      "page": 9,
+      "values": {
+        "min": 12,
+        "max": 19,
+        "max_extended": 21,
+        "cgpa_for_extended": 3.333
+      },
+      "text": "Credit load in Fall/Spring: minimum 12 credit hours (graduation cases may be excepted with committee proposal and faculty council approval). Maximum 19; may be raised to 21 for students with CGPA of at least 3.333, or for non-struggling students graduating in the final level."
+    },
+    {
+      "id": "load_probation",
+      "article": 10,
+      "page": 9,
+      "values": {
+        "max": 12
+      },
+      "text": "A struggling (academic probation) student may not register more than 12 credit hours in Fall or Spring."
+    },
+    {
+      "id": "load_summer",
+      "article": 10,
+      "page": 9,
+      "values": {
+        "max": 9
+      },
+      "text": "Maximum credit load in the summer semester is 9 credit hours."
+    },
+    {
+      "id": "levels",
+      "article": 11,
+      "page": 10,
+      "values": {
+        "1": [
+          0,
+          28
+        ],
+        "2": [
+          29,
+          64
+        ],
+        "3": [
+          65,
+          98
+        ],
+        "4": [
+          99,
+          140
+        ]
+      },
+      "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+    },
+    {
+      "id": "advisor",
+      "article": 12,
+      "page": 10,
+      "values": {},
+      "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+    },
+    {
+      "id": "prerequisite",
+      "article": 13,
+      "page": 10,
+      "values": {},
+      "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+    },
+    {
+      "id": "add_drop",
+      "article": 14,
+      "page": 10,
+      "values": {},
+      "text": "Add/drop is allowed from week 2 to the end of week 3 of a main semester (end of week 1 in summer), with advisor approval and without breaking the credit load limits."
+    },
+    {
+      "id": "withdrawal",
+      "article": 15,
+      "page": 10,
+      "values": {},
+      "text": "Course withdrawal (grade W) is allowed from week 4 to the end of week 12 of a main semester (during week 6 in summer), without breaking the credit load limits and without having exceeded the allowed absence."
+    },
+    {
+      "id": "attendance",
+      "article": 16,
+      "page": 11,
+      "values": {
+        "min_attendance": 0.75
+      },
+      "text": "At least 75% attendance is needed to sit the final exam. Warnings at 15% and 20% absence; above 25% absence the student is barred, gets FW and must repeat the course."
+    },
+    {
+      "id": "missed_final",
+      "article": 17,
+      "page": 11,
+      "values": {
+        "min_coursework": 0.6,
+        "max_semesters_with_incomplete": 3
+      },
+      "text": "Missing the final exam: with a compelling excuse accepted by the Education and Student Affairs Committee, submitted within two days of the exam with an incomplete-course request, the student gets Incomplete (I), provided they have at least 60% of the coursework marks and were not barred for absence. The exam is then taken in the first week of the next semester, or as the faculty council decides, and added to the earlier marks. Not completing it gives Abs and the course must be repeated. Incomplete requests are allowed in at most three semesters during the study period. Missing the final without an accepted excuse gives Abs and the course must be repeated."
+    },
+    {
+      "id": "repeat",
+      "article": 18,
+      "page": 11,
+      "values": {},
+      "text": "A course graded F, (F), Abs or FW must be repeated if compulsory; an elective may be replaced by another. A probation student may repeat a course to improve CGPA."
+    },
+    {
+      "id": "probation",
+      "article": 19,
+      "page": 12,
+      "values": {
+        "cgpa_after_sem2": 1.666,
+        "cgpa_later": 2.0
+      },
+      "text": "A student is struggling and put on academic probation if CGPA is below 1.666 at the end of the second semester, or below 2.000 in any later semester. While on probation no more than 12 credit hours may be registered."
+    },
+    {
+      "id": "graduation",
+      "article": 8,
+      "page": 6,
+      "values": {
+        "total": 140,
+        "min_cgpa": 2.0,
+        "min_semesters": 7
+      },
+      "text": "Graduation needs at least 140 credit hours, CGPA of at least 2.00 and at least 7 main semesters: university requirements 10 (4 compulsory + 6 elective), faculty requirements 60 (48 compulsory + 12 elective), program requirements 70 (58 compulsory including 4 field training + 12 elective)."
+    }
+  ],
+  "missing_information": [
+    "timetable / time slots (conflicts cannot be checked)",
+    "which courses are actually offered this semester (only the recommended plan semester is given)",
+    "an explicit minimum level per course (only prerequisites and the plan are given)"
+  ]
+}

@@ -1,0 +1,1871 @@
+{
+  "profiles": {
+    "1_unmet_prerequisite": {
+      "program": "Intelligent Systems",
+      "semesters_completed": 2,
+      "passed_courses": [
+        "02-24-00101",
+        "02-24-00102",
+        "02-24-00103",
+        "02-24-00104",
+        "02-24-00105",
+        "02-24-00106",
+        "02-24-00107",
+        "02-24-00108",
+        "02-24-00109",
+        "02-24-00110"
+      ],
+      "other_credits": 4,
+      "cgpa": 2.9,
+      "term": "fall",
+      "desired_credits": 17,
+      "interests": [
+        "neural networks",
+        "computer vision"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "goal": "AI engineer",
+      "requested_courses": [
+        "02-24-03302"
+      ]
+    },
+    "2_over_credit_limit": {
+      "program": "Computing and Data Sciences",
+      "semesters_completed": 5,
+      "passed_courses": [
+        "02-24-00101",
+        "02-24-00102",
+        "02-24-00103",
+        "02-24-00104",
+        "02-24-00105",
+        "02-24-00106",
+        "02-24-00107",
+        "02-24-00108",
+        "02-24-00109",
+        "02-24-00110",
+        "02-24-00201",
+        "02-24-00202",
+        "02-24-00203",
+        "02-24-00204",
+        "02-24-00205",
+        "02-24-00206",
+        "02-24-01201",
+        "02-24-01202",
+        "02-24-01203",
+        "02-24-01204",
+        "02-24-01301",
+        "02-24-01302",
+        "02-24-01303"
+      ],
+      "other_credits": 14,
+      "cgpa": 2.5,
+      "term": "spring",
+      "desired_credits": 24,
+      "interests": [
+        "data mining",
+        "cloud computing"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "goal": "data engineer",
+      "requested_courses": [
+        "02-24-01304",
+        "02-24-01305",
+        "02-24-01306",
+        "02-24-00301",
+        "02-24-00303",
+        "02-24-00304",
+        "02-24-00305",
+        "02-24-00306"
+      ]
+    },
+    "3_academic_probation": {
+      "program": "Business Analytics",
+      "semesters_completed": 4,
+      "passed_courses": [
+        "02-24-00101",
+        "02-24-00102",
+        "02-24-00103",
+        "02-24-00104",
+        "02-24-00105",
+        "02-24-00106",
+        "02-24-00107",
+        "02-24-00108",
+        "02-24-00109",
+        "02-24-00110",
+        "02-24-00201",
+        "02-24-00202",
+        "02-24-00203",
+        "02-24-02201",
+        "02-24-02202"
+      ],
+      "other_credits": 4,
+      "cgpa": 1.8,
+      "failed_courses": [
+        "02-24-00205"
+      ],
+      "term": "fall",
+      "desired_credits": 18,
+      "interests": [
+        "business",
+        "marketing"
+      ],
+      "skills": [
+        "Excel"
+      ],
+      "goal": "business analyst",
+      "requested_courses": []
+    },
+    "4_high_cgpa_extended_load": {
+      "program": "Cybersecurity",
+      "semesters_completed": 4,
+      "passed_courses": [
+        "02-24-00101",
+        "02-24-00102",
+        "02-24-00103",
+        "02-24-00104",
+        "02-24-00105",
+        "02-24-00106",
+        "02-24-00107",
+        "02-24-00108",
+        "02-24-00109",
+        "02-24-00110",
+        "02-24-00201",
+        "02-24-00202",
+        "02-24-00203",
+        "02-24-00204",
+        "02-24-00205",
+        "02-24-00206",
+        "02-24-00307",
+        "02-24-06201",
+        "02-24-06202",
+        "02-24-06203"
+      ],
+      "other_credits": 8,
+      "cgpa": 3.6,
+      "term": "fall",
+      "desired_credits": 21,
+      "interests": [
+        "network security",
+        "software security"
+      ],
+      "skills": [
+        "C",
+        "Linux"
+      ],
+      "goal": "security engineer",
+      "requested_courses": []
+    },
+    "5_summer_limit": {
+      "program": "Media Analytics",
+      "semesters_completed": 4,
+      "passed_courses": [
+        "02-24-00101",
+        "02-24-00102",
+        "02-24-00103",
+        "02-24-00104",
+        "02-24-00105",
+        "02-24-00106",
+        "02-24-00107",
+        "02-24-00108",
+        "02-24-00109",
+        "02-24-00110",
+        "02-24-00201",
+        "02-24-00202",
+        "02-24-00203",
+        "02-24-00204",
+        "02-24-00205",
+        "02-24-00206",
+        "02-24-04201",
+        "02-24-04202",
+        "02-24-04203",
+        "02-24-04204"
+      ],
+      "other_credits": 8,
+      "cgpa": 3.0,
+      "term": "summer",
+      "desired_credits": 12,
+      "interests": [
+        "video production",
+        "journalism"
+      ],
+      "skills": [
+        "video editing"
+      ],
+      "goal": "digital media producer",
+      "requested_courses": [
+        "02-24-04205",
+        "02-24-04301",
+        "02-24-04302",
+        "02-24-04303"
+      ]
+    },
+    "6_new_student_missing_data": {
+      "program": "Intelligent Systems",
+      "semesters_completed": 0,
+      "passed_courses": [],
+      "other_credits": 0,
+      "cgpa": null,
+      "term": "fall",
+      "desired_credits": 17,
+      "interests": [
+        "artificial intelligence"
+      ],
+      "skills": [
+        "basic programming"
+      ],
+      "goal": "not decided",
+      "requested_courses": [
+        "02-24-00205",
+        "02-24-99999"
+      ]
+    }
+  },
+  "results": {
+    "1_unmet_prerequisite": {
+      "student": {
+        "program": "Intelligent Systems",
+        "semesters_completed": 2,
+        "passed_courses": [
+          "02-24-00101",
+          "02-24-00102",
+          "02-24-00103",
+          "02-24-00104",
+          "02-24-00105",
+          "02-24-00106",
+          "02-24-00107",
+          "02-24-00108",
+          "02-24-00109",
+          "02-24-00110"
+        ],
+        "other_credits": 4,
+        "cgpa": 2.9,
+        "term": "fall",
+        "desired_credits": 17,
+        "interests": [
+          "neural networks",
+          "computer vision"
+        ],
+        "skills": [
+          "Python"
+        ],
+        "goal": "AI engineer",
+        "requested_courses": [
+          "02-24-03302"
+        ],
+        "earned_credits": 34,
+        "level": 2,
+        "probation": false
+      },
+      "limit": {
+        "max": 19,
+        "min": 12,
+        "why": "regular maximum (Article 10)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-00203",
+          "name": "Numerical Computations",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 3",
+          "eligibility": "prerequisites passed: 02-24-00101",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00203",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              39
+            ],
+            "passage": "Course 02-24-00203: Numerical Computations. Credits: 3. Level 2. Prerequisites: 02-24-00101 Linear Algebra. Offered in: Business Analytics (plan, semester 3); College Core (core); Computing and Data Sciences (plan, semester 3); Cybersecurity (plan, semester 3); Healthcare Informatics and Data Analytics (plan, semester 3); Intelligent Systems (plan,"
+          }
+        },
+        {
+          "code": "02-24-03201",
+          "name": "Smart Systems and Computational Intelligence",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 3; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00109",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-03201",
+            "pdf_pages": [
+              25,
+              51
+            ],
+            "passage": "Course 02-24-03201: Smart Systems and Computational Intelligence. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 3).\nIntelligent systems and evolutionary algorithms, Computational intelligence, Intelligent behavior and nature-inspired algorithms: Genetic algor"
+          }
+        },
+        {
+          "code": "02-24-03202",
+          "name": "Operations Research",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 3",
+          "eligibility": "prerequisites passed: 02-24-00106",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-03202",
+            "pdf_pages": [
+              25,
+              51
+            ],
+            "passage": "Course 02-24-03202: Operations Research. Credits: 3. Level 2. Prerequisites: 02-24-00106 Probability and Statistics I. Offered in: Intelligent Systems (plan, semester 3).\nModeling techniques, Linear and integer programming, Introduction to non-linear optimization, Decision theory, Game theory, Queuing models, Markov chains"
+          }
+        },
+        {
+          "code": "02-24-00201",
+          "name": "Probability and Statistics II",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 3",
+          "eligibility": "prerequisites passed: 02-24-00106",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00201",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              39
+            ],
+            "passage": "Course 02-24-00201: Probability and Statistics II. Credits: 3. Level 2. Prerequisites: 02-24-00106 Probability and Statistics I. Offered in: Business Analytics (plan, semester 3); College Core (core); Computing and Data Sciences (plan, semester 3); Cybersecurity (plan, semester 3); Healthcare Informatics and Data Analytics (plan, semester 3); Intel"
+          }
+        },
+        {
+          "code": "02-24-00202",
+          "name": "Introduction to Databases",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 3",
+          "eligibility": "prerequisites passed: 02-24-00105, 02-24-00108",
+          "warnings": [
+            "Table and course description disagree on prerequisites; both were required here."
+          ],
+          "evidence": {
+            "source": "course-02-24-00202",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              39
+            ],
+            "passage": "Course 02-24-00202: Introduction to Databases. Credits: 3. Level 2. Prerequisites: 02-24-00105 Programming I. Offered in: Business Analytics (plan, semester 3); College Core (core); Computing and Data Sciences (plan, semester 3); Cybersecurity (plan, semester 3); Healthcare Informatics and Data Analytics (plan, semester 3); Intelligent Systems (pla"
+          }
+        }
+      ],
+      "total_credits": 15,
+      "rejected": [
+        {
+          "code": "02-24-03302",
+          "name": "Deep Learning",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-03204 Neural Networks.",
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-03302",
+            "pdf_pages": [
+              26,
+              51
+            ],
+            "passage": "Course 02-24-03302: Deep Learning. Credits: 3. Level 3. Prerequisites: 02-24-03204 Neural Networks. Offered in: Intelligent Systems (plan, semester 5).\nAuto-encoders, Convolutional neural networks, Recurrent neural networks (Hopfield - Boltzmann), Deep Neural Networks, Generative adversarial networks, Deep reinforcement learning, Tuning, Regulariza"
+          }
+        },
+        {
+          "code": "02-24-03401",
+          "name": "AI Platforms",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-03401",
+            "pdf_pages": [
+              27,
+              52
+            ],
+            "passage": "Course 02-24-03401: AI Platforms. Credits: 3. Level 4. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 7).\nFlow graphs, Dynamic computational graphs, AI platforms (Microsoft Azure Machine Learning, Google Cloud Prediction API), Frameworks: TensorFlow, PyTorch."
+          }
+        },
+        {
+          "code": "02-24-03204",
+          "name": "Neural Networks",
+          "reasons": [
+            "Would exceed the 17-credit load (the load the student asked for)."
+          ],
+          "evidence": {
+            "source": "course-02-24-03204",
+            "pdf_pages": [
+              26,
+              51
+            ],
+            "passage": "Course 02-24-03204: Neural Networks. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 4).\nFundamentals of neural networks, Shallow neural networks, Fuzzy neural networks, Activation functions, Gradient descent, Forward and backpropagation, Vectorization."
+          }
+        },
+        {
+          "code": "02-24-00205",
+          "name": "Machine Learning",
+          "reasons": [
+            "Would exceed the 17-credit load (the load the student asked for)."
+          ],
+          "evidence": {
+            "source": "course-02-24-00205",
+            "pdf_pages": [
+              16,
+              19,
+              23,
+              26,
+              29,
+              32,
+              35,
+              40
+            ],
+            "passage": "Course 02-24-00205: Machine Learning. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Business Analytics (plan, semester 4); College Core (core); Computing and Data Sciences (plan, semester 4); Cybersecurity (plan, semester 4); Healthcare Informatics and Data Analytics (plan, semester 4); Intelli"
+          }
+        },
+        {
+          "code": "02-24-03305",
+          "name": "Computer Vision",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-03305",
+            "pdf_pages": [
+              26,
+              52
+            ],
+            "passage": "Course 02-24-03305: Computer Vision. Credits: 3. Level 3. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 6).\nImage formation, Image filtering, Boundary detection, Hough transform, Local invariant features, Image segmentation, Object recognition, Camera calibration, Stereovision, M"
+          }
+        },
+        {
+          "code": "02-24-03407",
+          "name": "Visual Recognition",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-03305 Computer Vision.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-03407",
+            "pdf_pages": [
+              27,
+              53
+            ],
+            "passage": "Course 02-24-03407: Visual Recognition. Credits: 3. Level 4. Prerequisites: 02-24-03305 Computer Vision. Offered in: Intelligent Systems (plan, semester 8).\nEnd-to-end models, Image classification, Localization and detection, Implementation, Training and debugging, Long/short term memory, Image captioning using deep learning."
+          }
+        }
+      ],
+      "flags": [
+        "2 credits of the desired load are still free.",
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_regular",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "Credit load in Fall/Spring: minimum 12 credit hours (graduation cases may be excepted with committee proposal and faculty council approval). Maximum 19; may be raised to 21 for students with CGPA of at least 3.333, or for non-struggling students graduating in the final level."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    },
+    "2_over_credit_limit": {
+      "student": {
+        "program": "Computing and Data Sciences",
+        "semesters_completed": 5,
+        "passed_courses": [
+          "02-24-00101",
+          "02-24-00102",
+          "02-24-00103",
+          "02-24-00104",
+          "02-24-00105",
+          "02-24-00106",
+          "02-24-00107",
+          "02-24-00108",
+          "02-24-00109",
+          "02-24-00110",
+          "02-24-00201",
+          "02-24-00202",
+          "02-24-00203",
+          "02-24-00204",
+          "02-24-00205",
+          "02-24-00206",
+          "02-24-01201",
+          "02-24-01202",
+          "02-24-01203",
+          "02-24-01204",
+          "02-24-01301",
+          "02-24-01302",
+          "02-24-01303"
+        ],
+        "other_credits": 14,
+        "cgpa": 2.5,
+        "term": "spring",
+        "desired_credits": 24,
+        "interests": [
+          "data mining",
+          "cloud computing"
+        ],
+        "skills": [
+          "SQL"
+        ],
+        "goal": "data engineer",
+        "requested_courses": [
+          "02-24-01304",
+          "02-24-01305",
+          "02-24-01306",
+          "02-24-00301",
+          "02-24-00303",
+          "02-24-00304",
+          "02-24-00305",
+          "02-24-00306"
+        ],
+        "earned_credits": 83,
+        "level": 3,
+        "probation": false
+      },
+      "limit": {
+        "max": 19,
+        "min": 12,
+        "why": "regular maximum (Article 10)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-01304",
+          "name": "Data Computation and Analysis",
+          "credits": 3,
+          "reason": "compulsory course; requested by the student; study plan semester 6; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00205, 02-24-00206",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-01304",
+            "pdf_pages": [
+              19,
+              43
+            ],
+            "passage": "Course 02-24-01304: Data Computation and Analysis. Credits: 3. Level 3. Prerequisites: 02-24-00205 Machine Learning, 02-24-00206 Data Mining and Analytics. Offered in: Computing and Data Sciences (plan, semester 6).\nData storage platforms, Data manipulation, Data cleaning, Data analysis, Dimensionality reduction, Numerical methods for machine learn"
+          }
+        },
+        {
+          "code": "02-24-01306",
+          "name": "Computing Intensive Statistical Methods",
+          "credits": 3,
+          "reason": "compulsory course; requested by the student; study plan semester 6",
+          "eligibility": "prerequisites passed: 02-24-00201",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-01306",
+            "pdf_pages": [
+              19,
+              43
+            ],
+            "passage": "Course 02-24-01306: Computing Intensive Statistical Methods. Credits: 3. Level 3. Prerequisites: 02-24-00201 Probability and Statistics II. Offered in: Computing and Data Sciences (plan, semester 6).\nEmpirical distribution, Estimation of population distribution, General algorithm of bootstrap method, Bootstrap estimates of standard deviation and bi"
+          }
+        },
+        {
+          "code": "02-24-01305",
+          "name": "Survey Methodology",
+          "credits": 3,
+          "reason": "compulsory course; requested by the student; study plan semester 6",
+          "eligibility": "prerequisites passed: 02-24-00201",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-01305",
+            "pdf_pages": [
+              19,
+              43
+            ],
+            "passage": "Course 02-24-01305: Survey Methodology. Credits: 3. Level 3. Prerequisites: 02-24-00201 Probability and Statistics II. Offered in: Computing and Data Sciences (plan, semester 6).\nPlanning of surveys, Questionnaire construction, Methods of data collection, Fieldwork procedures, Sources of errors, Basic ideas of sampling, Simple random sampling, Stra"
+          }
+        },
+        {
+          "code": "02-24-00304",
+          "name": "Distributed Processing",
+          "credits": 3,
+          "reason": "faculty elective course; requested by the student",
+          "eligibility": "prerequisites passed: 02-24-00103, 02-24-00108",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00304",
+            "pdf_pages": [
+              17,
+              40
+            ],
+            "passage": "Course 02-24-00304: Distributed Processing. Credits: 3. Level 3. Prerequisites: 02-24-00103 Introduction to Computer Systems, 02-24-00108 Data Structures and Algorithms. Offered in: College Core (elective).\nParallel and distributed systems architecture models, Distributed communication and message passing (Case Studies: sockets, RPC, RMI, MPI), Dis"
+          }
+        },
+        {
+          "code": "02-24-00301",
+          "name": "Software Engineering",
+          "credits": 3,
+          "reason": "faculty elective course; requested by the student",
+          "eligibility": "prerequisites passed: 02-24-00110",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00301",
+            "pdf_pages": [
+              17,
+              40
+            ],
+            "passage": "Course 02-24-00301: Software Engineering. Credits: 3. Level 3. Prerequisites: 02-24-00110 Programming II. Offered in: College Core (elective).\nConcepts of software development, Software life cycle and process models, Software project management, Software tools and environments, Requirements engineering, Data and process modeling, Software design te"
+          }
+        },
+        {
+          "code": "02-24-00303",
+          "name": "Algorithm Design",
+          "credits": 3,
+          "reason": "faculty elective course; requested by the student",
+          "eligibility": "prerequisites passed: 02-24-00108",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00303",
+            "pdf_pages": [
+              17,
+              40
+            ],
+            "passage": "Course 02-24-00303: Algorithm Design. Credits: 3. Level 3. Prerequisites: 02-24-00108 Data Structures and Algorithms. Offered in: College Core (elective).\nAsymptotic notations, Solving recursive relations, Basic analysis measures: Worst and average-case complexity bounds, Amortized analysis, Randomization, Fundamental design strategies: Divide-and-"
+          }
+        }
+      ],
+      "total_credits": 18,
+      "rejected": [
+        {
+          "code": "02-24-00305",
+          "name": "Mobile Programming",
+          "reasons": [
+            "Would exceed the 19-credit load (regular maximum (Article 10))."
+          ],
+          "evidence": {
+            "source": "course-02-24-00305",
+            "pdf_pages": [
+              17,
+              41
+            ],
+            "passage": "Course 02-24-00305: Mobile Programming. Credits: 3. Level 3. Prerequisites: 02-24-00105 Programming I. Offered in: College Core (elective).\nMobile application development frameworks, Design techniques, Methodologies for mobile application development, Android development w/ Java, iOS development w/ Swift, Using Native React, RESTful and Non-RESTful"
+          }
+        },
+        {
+          "code": "02-24-00306",
+          "name": "Web Programming",
+          "reasons": [
+            "Would exceed the 19-credit load (regular maximum (Article 10))."
+          ],
+          "evidence": {
+            "source": "course-02-24-00306",
+            "pdf_pages": [
+              17,
+              41
+            ],
+            "passage": "Course 02-24-00306: Web Programming. Credits: 3. Level 3. Prerequisites: 02-24-00105 Programming I. Offered in: College Core (elective).\nWeb fundamentals, Programming Languages for the Web, HTML Basics, Using HTML, Using CSS and templates, Basics of JavaScript, Programming with JavaScript, Introduction to front end programming, PHP, Django, Angular"
+          }
+        },
+        {
+          "code": "02-24-01406",
+          "name": "Distributed Data Analysis",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-01406",
+            "pdf_pages": [
+              20,
+              44
+            ],
+            "passage": "Course 02-24-01406: Distributed Data Analysis. Credits: 3. Level 4. Prerequisites: 02-24-00202 Introduction to Databases, 02-24-00204 Cloud Computing, 02-24-00206 Data Mining and Analytics. Offered in: Computing and Data Sciences (plan, semester 8).\nIntroduction to distributed processing, Parallel computing, Distributed processing platforms, Data a"
+          }
+        },
+        {
+          "code": "02-24-01407",
+          "name": "Stream Processing",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-01407",
+            "pdf_pages": [
+              20,
+              44
+            ],
+            "passage": "Course 02-24-01407: Stream Processing. Credits: 3. Level 4. Prerequisites: 02-24-00108 Data Structures and Algorithms, 02-24-00206 Data Mining and Analytics. Offered in: Computing and Data Sciences (plan, semester 8).\nDealing with big data online, Data streaming, Implications and impacts, Streaming applications, Stream processing frameworks, Stream"
+          }
+        },
+        {
+          "code": "02-24-01401",
+          "name": "Big Data Analytics",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-01401",
+            "pdf_pages": [
+              20,
+              43
+            ],
+            "passage": "Course 02-24-01401: Big Data Analytics. Credits: 3. Level 4. Prerequisites: 02-24-00105 Programming I, 02-24-00205 Machine Learning, 02-24-00206 Data Mining and Analytics. Offered in: Computing and Data Sciences (plan, semester 7).\nBasics of big data, Big data issues, Big data processing, Streaming big data, Web and social networks data, Classifica"
+          }
+        },
+        {
+          "code": "02-24-01416",
+          "name": "Advanced Database Systems",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-01416",
+            "pdf_pages": [
+              21,
+              45
+            ],
+            "passage": "Course 02-24-01416: Advanced Database Systems. Credits: 3. Level 4. Prerequisites: 02-24-00202 Introduction to Databases. Offered in: Computing and Data Sciences (elective).\nTransaction handling, Advanced and embedded SQL, Triggers and stored procedures, Client and server side applications, Efficient storing, accessing, securing and recovering of d"
+          }
+        },
+        {
+          "code": "02-24-01413",
+          "name": "Data Compression Techniques",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-01413",
+            "pdf_pages": [
+              21,
+              45
+            ],
+            "passage": "Course 02-24-01413: Data Compression Techniques. Credits: 3. Level 4. Prerequisites: 02-24-00108 Data Structures and Algorithms. Offered in: Computing and Data Sciences (elective).\nBasics of information theory, Basic data compression techniques, Lossless and lossy compression, Huffman coding, LZW coding, Entropy coding, Text compression, Video and "
+          }
+        }
+      ],
+      "flags": [
+        "Requested load of 24 credits exceeds the limit; capped at 19 (regular maximum (Article 10)).",
+        "1 credits of the desired load are still free.",
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_regular",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "Credit load in Fall/Spring: minimum 12 credit hours (graduation cases may be excepted with committee proposal and faculty council approval). Maximum 19; may be raised to 21 for students with CGPA of at least 3.333, or for non-struggling students graduating in the final level."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    },
+    "3_academic_probation": {
+      "student": {
+        "program": "Business Analytics",
+        "semesters_completed": 4,
+        "passed_courses": [
+          "02-24-00101",
+          "02-24-00102",
+          "02-24-00103",
+          "02-24-00104",
+          "02-24-00105",
+          "02-24-00106",
+          "02-24-00107",
+          "02-24-00108",
+          "02-24-00109",
+          "02-24-00110",
+          "02-24-00201",
+          "02-24-00202",
+          "02-24-00203",
+          "02-24-02201",
+          "02-24-02202"
+        ],
+        "other_credits": 4,
+        "cgpa": 1.8,
+        "failed_courses": [
+          "02-24-00205"
+        ],
+        "term": "fall",
+        "desired_credits": 18,
+        "interests": [
+          "business",
+          "marketing"
+        ],
+        "skills": [
+          "Excel"
+        ],
+        "goal": "business analyst",
+        "requested_courses": [],
+        "earned_credits": 49,
+        "level": 2,
+        "probation": true
+      },
+      "limit": {
+        "max": 12,
+        "min": 12,
+        "why": "academic probation (Articles 10, 19)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-00205",
+          "name": "Machine Learning",
+          "credits": 3,
+          "reason": "compulsory course; must be repeated (Article 18); study plan semester 4",
+          "eligibility": "prerequisites passed: 02-24-00109",
+          "warnings": [
+            "Study plan places it in semester 4 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-00205",
+            "pdf_pages": [
+              16,
+              19,
+              23,
+              26,
+              29,
+              32,
+              35,
+              40
+            ],
+            "passage": "Course 02-24-00205: Machine Learning. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Business Analytics (plan, semester 4); College Core (core); Computing and Data Sciences (plan, semester 4); Cybersecurity (plan, semester 4); Healthcare Informatics and Data Analytics (plan, semester 4); Intelli"
+          }
+        },
+        {
+          "code": "02-24-02204",
+          "name": "Financial Planning and Analysis",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 4; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-02201",
+          "warnings": [
+            "Table and course description disagree on prerequisites; both were required here.",
+            "Study plan places it in semester 4 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-02204",
+            "pdf_pages": [
+              23,
+              46
+            ],
+            "passage": "Course 02-24-02204: Financial Planning and Analysis. Credits: 3. Level 2. Prerequisites: 02-24-02201 Introduction to Business. Offered in: Business Analytics (plan, semester 4).\nThe course covers the concepts of cash flows, fund flow statements and the numerous financial ratios explained through cases and examples.\nWARNING: the bylaw is inconsisten"
+          }
+        },
+        {
+          "code": "02-24-02203",
+          "name": "System Analysis & Design",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 4; description mentions: business",
+          "eligibility": "prerequisites passed: 02-24-00202",
+          "warnings": [
+            "Study plan places it in semester 4 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-02203",
+            "pdf_pages": [
+              23,
+              46
+            ],
+            "passage": "Course 02-24-02203: System Analysis & Design. Credits: 3. Level 2. Prerequisites: 02-24-00202 Introduction to Databases. Offered in: Business Analytics (plan, semester 4).\nThis course deal with planning the development of information systems through understanding and specifying in detail what a system should do and how the components of the system "
+          }
+        },
+        {
+          "code": "02-24-00206",
+          "name": "Data Mining and Analytics",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 4",
+          "eligibility": "prerequisites passed: 02-24-00201",
+          "warnings": [
+            "Study plan places it in semester 4 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-00206",
+            "pdf_pages": [
+              16,
+              19,
+              23,
+              26,
+              29,
+              32,
+              35,
+              40
+            ],
+            "passage": "Course 02-24-00206: Data Mining and Analytics. Credits: 3. Level 2. Prerequisites: 02-24-00201 Probability and Statistics II. Offered in: Business Analytics (plan, semester 4); College Core (core); Computing and Data Sciences (plan, semester 4); Cybersecurity (plan, semester 4); Healthcare Informatics and Data Analytics (plan, semester 4); Intellig"
+          }
+        }
+      ],
+      "total_credits": 12,
+      "rejected": [
+        {
+          "code": "02-24-02302",
+          "name": "Quantitative Analysis",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-02302",
+            "pdf_pages": [
+              23,
+              47
+            ],
+            "passage": "Course 02-24-02302: Quantitative Analysis. Credits: 3. Level 3. Prerequisites: 02-24-00102 Calculus. Offered in: Business Analytics (plan, semester 5).\nThis course helps the student to quickly learn and review topics related to quantitative decision making in business. Related to the decision-making tools and models used by managers at every stage "
+          }
+        },
+        {
+          "code": "02-24-02303",
+          "name": "Data Warehousing & Business Intelligence",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-02303",
+            "pdf_pages": [
+              23,
+              47
+            ],
+            "passage": "Course 02-24-02303: Data Warehousing & Business Intelligence. Credits: 3. Level 3. Prerequisites: 02-24-00202 Introduction to Databases. Offered in: Business Analytics (plan, semester 5).\nThis course will allow student to learn in a very simple way how to identify, design and develop analytical information systems, such as Business Intelligence wit"
+          }
+        },
+        {
+          "code": "02-24-02301",
+          "name": "Business Process Modeling and Integration",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-02203 System Analysis & Design.",
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-02301",
+            "pdf_pages": [
+              23,
+              46
+            ],
+            "passage": "Course 02-24-02301: Business Process Modeling and Integration. Credits: 3. Level 3. Prerequisites: 02-24-02203 System Analysis & Design. Offered in: Business Analytics (plan, semester 5).\nThis course will introduce the best-practice industry process modeling standards in order to equip the student with a solid understanding of practical tools and t"
+          }
+        },
+        {
+          "code": "02-24-02306",
+          "name": "Data Driven Marketing",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00206 Data Mining and Analytics.",
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-02306",
+            "pdf_pages": [
+              23,
+              47
+            ],
+            "passage": "Course 02-24-02306: Data Driven Marketing. Credits: 3. Level 3. Prerequisites: 02-24-00206 Data Mining and Analytics. Offered in: Business Analytics (plan, semester 6).\nThis course focus on helping students define strategies and tactics to distil actionable insights from the data they have available and applying them to their marketing."
+          }
+        },
+        {
+          "code": "02-24-02305",
+          "name": "Enterprise Information Systems",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-02301 Business Process Modeling and Integration.",
+            "[FICTIONAL sample policy] Level 3 course, student is level 2."
+          ],
+          "evidence": {
+            "source": "course-02-24-02305",
+            "pdf_pages": [
+              23,
+              47
+            ],
+            "passage": "Course 02-24-02305: Enterprise Information Systems. Credits: 3. Level 3. Prerequisites: 02-24-02301 Business Process Modeling and Integration. Offered in: Business Analytics (plan, semester 6).\nThis course aims to provide students with solid understanding of IT role at the enterprise. It is viewed as a combination of business management practice an"
+          }
+        }
+      ],
+      "flags": [
+        "Requested load of 18 credits exceeds the limit; capped at 12 (academic probation (Articles 10, 19)).",
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_probation",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "A struggling (academic probation) student may not register more than 12 credit hours in Fall or Spring."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    },
+    "4_high_cgpa_extended_load": {
+      "student": {
+        "program": "Cybersecurity",
+        "semesters_completed": 4,
+        "passed_courses": [
+          "02-24-00101",
+          "02-24-00102",
+          "02-24-00103",
+          "02-24-00104",
+          "02-24-00105",
+          "02-24-00106",
+          "02-24-00107",
+          "02-24-00108",
+          "02-24-00109",
+          "02-24-00110",
+          "02-24-00201",
+          "02-24-00202",
+          "02-24-00203",
+          "02-24-00204",
+          "02-24-00205",
+          "02-24-00206",
+          "02-24-00307",
+          "02-24-06201",
+          "02-24-06202",
+          "02-24-06203"
+        ],
+        "other_credits": 8,
+        "cgpa": 3.6,
+        "term": "fall",
+        "desired_credits": 21,
+        "interests": [
+          "network security",
+          "software security"
+        ],
+        "skills": [
+          "C",
+          "Linux"
+        ],
+        "goal": "security engineer",
+        "requested_courses": [],
+        "earned_credits": 68,
+        "level": 3,
+        "probation": false
+      },
+      "limit": {
+        "max": 21,
+        "min": 12,
+        "why": "CGPA of at least 3.333 (Article 10)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-06303",
+          "name": "Secure Software Development",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 5; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00110, 02-24-06201",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-06303",
+            "pdf_pages": [
+              35,
+              65
+            ],
+            "passage": "Course 02-24-06303: Secure Software Development. Credits: 3. Level 3. Prerequisites: 02-24-00110 Programming II, 02-24-06201 Introduction to Cybersecurity. Offered in: Cybersecurity (plan, semester 5).\nFundamental design principles including least privilege, open design, and abstraction, Security specification requirements and their role in design,"
+          }
+        },
+        {
+          "code": "02-24-00308",
+          "name": "Computer Networks",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 5; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00103, 02-24-00105",
+          "warnings": [
+            "The bylaw lists a prerequisite that does not exist (02-24-00605); ask the advisor.",
+            "Table and course description disagree on prerequisites; both were required here."
+          ],
+          "evidence": {
+            "source": "course-02-24-00308",
+            "pdf_pages": [
+              17,
+              35,
+              41,
+              64
+            ],
+            "passage": "Course 02-24-00308: Computer Networks. Credits: 3. Level 3. Prerequisites: 02-24-00103 Introduction to Computer Systems, 02-24-00105 Programming I. Offered in: College Core (elective); Cybersecurity (plan, semester 5).\nIntroduction to network architecture, layering, and protocols, Principles of network applications and application layer protocols e"
+          }
+        },
+        {
+          "code": "02-24-06302",
+          "name": "Operating Systems Security",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 5; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00307, 02-24-06201",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-06302",
+            "pdf_pages": [
+              35,
+              64
+            ],
+            "passage": "Course 02-24-06302: Operating Systems Security. Credits: 3. Level 3. Prerequisites: 02-24-00307 Operating Systems, 02-24-06201 Introduction to Cybersecurity. Offered in: Cybersecurity (plan, semester 5).\nIntroduction to Operating Systems Security, File system security, Access control mechanisms, memory protections, Interprocess communication vulner"
+          }
+        },
+        {
+          "code": "02-24-06306",
+          "name": "Information Security Management",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 6; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00202, 02-24-06201",
+          "warnings": [
+            "Study plan places it in semester 6 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-06306",
+            "pdf_pages": [
+              35,
+              65
+            ],
+            "passage": "Course 02-24-06306: Information Security Management. Credits: 3. Level 3. Prerequisites: 02-24-00202 Introduction to Databases, 02-24-06201 Introduction to Cybersecurity. Offered in: Cybersecurity (plan, semester 6).\nOverview of current information security management standards and practices, Basic micro and macro theory of information security, In"
+          }
+        },
+        {
+          "code": "02-24-06305",
+          "name": "Data Integrity and Authentication",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 6",
+          "eligibility": "prerequisites passed: 02-24-00202, 02-24-06203",
+          "warnings": [
+            "Study plan places it in semester 6 (other term); confirm it is offered."
+          ],
+          "evidence": {
+            "source": "course-02-24-06305",
+            "pdf_pages": [
+              35,
+              65
+            ],
+            "passage": "Course 02-24-06305: Data Integrity and Authentication. Credits: 3. Level 3. Prerequisites: 02-24-00202 Introduction to Databases, 02-24-06203 Cryptography. Offered in: Cybersecurity (plan, semester 6).\nConcepts of authentication and authorization, Authentication techniques and their strengths and weaknesses, Password attack techniques, Password sto"
+          }
+        },
+        {
+          "code": "02-24-00301",
+          "name": "Software Engineering",
+          "credits": 3,
+          "reason": "faculty elective course; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00110",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00301",
+            "pdf_pages": [
+              17,
+              40
+            ],
+            "passage": "Course 02-24-00301: Software Engineering. Credits: 3. Level 3. Prerequisites: 02-24-00110 Programming II. Offered in: College Core (elective).\nConcepts of software development, Software life cycle and process models, Software project management, Software tools and environments, Requirements engineering, Data and process modeling, Software design te"
+          }
+        },
+        {
+          "code": "02-24-00304",
+          "name": "Distributed Processing",
+          "credits": 3,
+          "reason": "faculty elective course",
+          "eligibility": "prerequisites passed: 02-24-00103, 02-24-00108",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00304",
+            "pdf_pages": [
+              17,
+              40
+            ],
+            "passage": "Course 02-24-00304: Distributed Processing. Credits: 3. Level 3. Prerequisites: 02-24-00103 Introduction to Computer Systems, 02-24-00108 Data Structures and Algorithms. Offered in: College Core (elective).\nParallel and distributed systems architecture models, Distributed communication and message passing (Case Studies: sockets, RPC, RMI, MPI), Dis"
+          }
+        }
+      ],
+      "total_credits": 21,
+      "rejected": [
+        {
+          "code": "02-24-06401",
+          "name": "Social Network Computing",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00308 Computer Networks.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-06401",
+            "pdf_pages": [
+              36,
+              65
+            ],
+            "passage": "Course 02-24-06401: Social Network Computing. Credits: 3. Level 4. Prerequisites: 02-24-00308 Computer Networks, 02-24-06203 Cryptography. Offered in: Cybersecurity (plan, semester 7).\nIntroduction to online social networks computing, Theoretical foundation, Mathematical aspects, and applications of social computing, Network structure, Community st"
+          }
+        },
+        {
+          "code": "02-24-06304",
+          "name": "Computer and Network Security",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00308 Computer Networks."
+          ],
+          "evidence": {
+            "source": "course-02-24-06304",
+            "pdf_pages": [
+              35,
+              65
+            ],
+            "passage": "Course 02-24-06304: Computer and Network Security. Credits: 3. Level 3. Prerequisites: 02-24-00308 Computer Networks, 02-24-06203 Cryptography. Offered in: Cybersecurity (plan, semester 6).\nIntroduction to Computer and Network Security, exploits and defences, Web security issues and defense mechanisms, Network protocols security issues and defense "
+          }
+        },
+        {
+          "code": "02-24-06407",
+          "name": "Law and Cybersecurity",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-06407",
+            "pdf_pages": [
+              36,
+              66
+            ],
+            "passage": "Course 02-24-06407: Law and Cybersecurity. Credits: 3. Level 4. Prerequisites: 02-24-06201 Introduction to Cybersecurity. Offered in: Cybersecurity (plan, semester 8).\nData security law, Legal aspects of software development, Sensitive personal data, Human security factors, Privacy laws, Ethics and compliance, Cross borders privacy and data securit"
+          }
+        },
+        {
+          "code": "02-24-06411",
+          "name": "Software Security Engineering",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00301 Software Engineering, 02-24-06303 Secure Software Development.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-06411",
+            "pdf_pages": [
+              37,
+              66
+            ],
+            "passage": "Course 02-24-06411: Software Security Engineering. Credits: 3. Level 4. Prerequisites: 02-24-00301 Software Engineering, 02-24-06303 Secure Software Development. Offered in: Cybersecurity (elective).\nIntroduction to software security engineering, SQL injection, cross-site scripting, Request forgery, Clickjacking, Threat modeling, Session management"
+          }
+        }
+      ],
+      "flags": [
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_regular",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "Credit load in Fall/Spring: minimum 12 credit hours (graduation cases may be excepted with committee proposal and faculty council approval). Maximum 19; may be raised to 21 for students with CGPA of at least 3.333, or for non-struggling students graduating in the final level."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    },
+    "5_summer_limit": {
+      "student": {
+        "program": "Media Analytics",
+        "semesters_completed": 4,
+        "passed_courses": [
+          "02-24-00101",
+          "02-24-00102",
+          "02-24-00103",
+          "02-24-00104",
+          "02-24-00105",
+          "02-24-00106",
+          "02-24-00107",
+          "02-24-00108",
+          "02-24-00109",
+          "02-24-00110",
+          "02-24-00201",
+          "02-24-00202",
+          "02-24-00203",
+          "02-24-00204",
+          "02-24-00205",
+          "02-24-00206",
+          "02-24-04201",
+          "02-24-04202",
+          "02-24-04203",
+          "02-24-04204"
+        ],
+        "other_credits": 8,
+        "cgpa": 3.0,
+        "term": "summer",
+        "desired_credits": 12,
+        "interests": [
+          "video production",
+          "journalism"
+        ],
+        "skills": [
+          "video editing"
+        ],
+        "goal": "digital media producer",
+        "requested_courses": [
+          "02-24-04205",
+          "02-24-04301",
+          "02-24-04302",
+          "02-24-04303"
+        ],
+        "earned_credits": 68,
+        "level": 3,
+        "probation": false
+      },
+      "limit": {
+        "max": 9,
+        "min": 0,
+        "why": "summer maximum (Article 10)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-04205",
+          "name": "Field Training I",
+          "credits": 2,
+          "reason": "compulsory course; requested by the student",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-04205",
+            "pdf_pages": [
+              29
+            ],
+            "passage": "Course 02-24-04205: Field Training I. Credits: 2. Level 2. Prerequisites: none. Offered in: Media Analytics (plan, semester summer).\n"
+          }
+        },
+        {
+          "code": "02-24-04301",
+          "name": "Image Processing",
+          "credits": 3,
+          "reason": "compulsory course; requested by the student; study plan semester 5; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00101, 02-24-00203",
+          "warnings": [
+            "The bylaw does not say whether this course runs in summer."
+          ],
+          "evidence": {
+            "source": "course-02-24-04301",
+            "pdf_pages": [
+              29,
+              55
+            ],
+            "passage": "Course 02-24-04301: Image Processing. Credits: 3. Level 3. Prerequisites: 02-24-00101 Linear Algebra, 02-24-00203 Numerical Computations. Offered in: Media Analytics (plan, semester 5).\nThis course focuses on the theory and algorithms underlying a range of tasks including acquisition and formation, enhancement, segmentation, and representation. The"
+          }
+        },
+        {
+          "code": "02-24-04302",
+          "name": "Web Design and Search-Engine Optimization",
+          "credits": 3,
+          "reason": "compulsory course; requested by the student; study plan semester 5; among the closest matches to the stated interests",
+          "eligibility": "prerequisites passed: 02-24-00101, 02-24-00105",
+          "warnings": [
+            "Table and course description disagree on prerequisites; both were required here.",
+            "The bylaw does not say whether this course runs in summer."
+          ],
+          "evidence": {
+            "source": "course-02-24-04302",
+            "pdf_pages": [
+              29,
+              56
+            ],
+            "passage": "Course 02-24-04302: Web Design and Search-Engine Optimization. Credits: 3. Level 3. Prerequisites: 02-24-00105 Programming I. Offered in: Media Analytics (plan, semester 5).\nThis course will teach you to optimize website content for the best possible search engine ranking. You'll learn the theory behind Google search and other search engine algorit"
+          }
+        }
+      ],
+      "total_credits": 8,
+      "rejected": [
+        {
+          "code": "02-24-04303",
+          "name": "Computer Audio",
+          "reasons": [
+            "Would exceed the 9-credit load (summer maximum (Article 10))."
+          ],
+          "evidence": {
+            "source": "course-02-24-04303",
+            "pdf_pages": [
+              29,
+              56
+            ],
+            "passage": "Course 02-24-04303: Computer Audio. Credits: 3. Level 3. Prerequisites: 02-24-00108 Data Structures and Algorithms. Offered in: Media Analytics (plan, semester 5).\nThis course objective is to provide computer programmers with a thorough understanding of sound and music - and of the digital representation of those phenomena - that will help them to "
+          }
+        },
+        {
+          "code": "02-24-04306",
+          "name": "Media Processing",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-04301 Image Processing, 02-24-04303 Computer Audio."
+          ],
+          "evidence": {
+            "source": "course-02-24-04306",
+            "pdf_pages": [
+              29,
+              56
+            ],
+            "passage": "Course 02-24-04306: Media Processing. Credits: 3. Level 3. Prerequisites: 02-24-04301 Image Processing, 02-24-04303 Computer Audio. Offered in: Media Analytics (plan, semester 6).\nThis course teaches the fundamentals of media representation, storage, communication, and processing by digital means, with an emphasis on audio, still images, and video "
+          }
+        },
+        {
+          "code": "02-24-04402",
+          "name": "Digital Broadcasting",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-04402",
+            "pdf_pages": [
+              30,
+              57
+            ],
+            "passage": "Course 02-24-04402: Digital Broadcasting. Credits: 3. Level 4. Prerequisites: 02-24-00108 Data Structures and Algorithms, 02-24-04203 Digital Video Production. Offered in: Media Analytics (plan, semester 7).\nThis course is designed to provide students with groundwork in various forms of media, including writing, videography, broadcasting, or public"
+          }
+        },
+        {
+          "code": "02-24-04406",
+          "name": "Multimedia Analytics",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-04306 Media Processing.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-04406",
+            "pdf_pages": [
+              30,
+              58
+            ],
+            "passage": "Course 02-24-04406: Multimedia Analytics. Credits: 3. Level 4. Prerequisites: 02-24-00205 Machine Learning, 02-24-04306 Media Processing. Offered in: Media Analytics (plan, semester 8).\nThis course covers recent contributions in content-based indexing and retrieval, automatic or interactive multimedia data annotation, large-scale image analysis, vi"
+          }
+        },
+        {
+          "code": "02-24-04410",
+          "name": "Online Journalism",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-04410",
+            "pdf_pages": [
+              30,
+              58
+            ],
+            "passage": "Course 02-24-04410: Online Journalism. Credits: 3. Level 4. Prerequisites: none. Offered in: Media Analytics (elective).\nThis course focuses on the use of multimedia tools such as computers, internet, digital audio recorders, video recorders, cameras and GSM phones to tell stories and their effects on journalism’s role in society. It will also intr"
+          }
+        },
+        {
+          "code": "02-24-04411",
+          "name": "Computational Photography",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-04301 Image Processing.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-04411",
+            "pdf_pages": [
+              30,
+              58,
+              59
+            ],
+            "passage": "Course 02-24-04411: Computational Photography. Credits: 3. Level 4. Prerequisites: 02-24-04203 Digital Video Production, 02-24-04301 Image Processing. Offered in: Media Analytics (elective).\nThis course is concerned with overcoming the limitations of traditional photography with computation: in optics, sensors, and geometry; and even in composition"
+          }
+        },
+        {
+          "code": "02-24-04415",
+          "name": "Digital Media Forensics",
+          "reasons": [
+            "[FICTIONAL sample policy] Level 4 course, student is level 3."
+          ],
+          "evidence": {
+            "source": "course-02-24-04415",
+            "pdf_pages": [
+              30,
+              59
+            ],
+            "passage": "Course 02-24-04415: Digital Media Forensics. Credits: 3. Level 4. Prerequisites: none. Offered in: Media Analytics (elective).\nThis course provides a sound educational foundation for the performance of professional activities within the digital forensics discipline which will enable students to: (1) develop a knowledge base about computer crime, di"
+          }
+        }
+      ],
+      "flags": [
+        "Requested load of 12 credits exceeds the limit; capped at 9 (summer maximum (Article 10)).",
+        "1 credits of the desired load are still free.",
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_summer",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "Maximum credit load in the summer semester is 9 credit hours."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    },
+    "6_new_student_missing_data": {
+      "student": {
+        "program": "Intelligent Systems",
+        "semesters_completed": 0,
+        "passed_courses": [],
+        "other_credits": 0,
+        "cgpa": null,
+        "term": "fall",
+        "desired_credits": 17,
+        "interests": [
+          "artificial intelligence"
+        ],
+        "skills": [
+          "basic programming"
+        ],
+        "goal": "not decided",
+        "requested_courses": [
+          "02-24-00205",
+          "02-24-99999"
+        ],
+        "earned_credits": 0,
+        "level": 1,
+        "probation": false
+      },
+      "limit": {
+        "max": 19,
+        "min": 12,
+        "why": "regular maximum (Article 10)"
+      },
+      "recommended": [
+        {
+          "code": "02-24-00105",
+          "name": "Programming I",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 1; among the closest matches to the stated interests",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00105",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              38
+            ],
+            "passage": "Course 02-24-00105: Programming I. Credits: 3. Level 1. Prerequisites: none. Offered in: Business Analytics (plan, semester 1); College Core (core); Computing and Data Sciences (plan, semester 1); Cybersecurity (plan, semester 1); Healthcare Informatics and Data Analytics (plan, semester 1); Intelligent Systems (plan, semester 1); Media Analytics ("
+          }
+        },
+        {
+          "code": "02-24-00102",
+          "name": "Calculus",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 1",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00102",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              38
+            ],
+            "passage": "Course 02-24-00102: Calculus. Credits: 3. Level 1. Prerequisites: none. Offered in: Business Analytics (plan, semester 1); College Core (core); Computing and Data Sciences (plan, semester 1); Cybersecurity (plan, semester 1); Healthcare Informatics and Data Analytics (plan, semester 1); Intelligent Systems (plan, semester 1); Media Analytics (plan,"
+          }
+        },
+        {
+          "code": "02-24-00103",
+          "name": "Introduction to Computer Systems",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 1",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00103",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              38
+            ],
+            "passage": "Course 02-24-00103: Introduction to Computer Systems. Credits: 3. Level 1. Prerequisites: none. Offered in: Business Analytics (plan, semester 1); College Core (core); Computing and Data Sciences (plan, semester 1); Cybersecurity (plan, semester 1); Healthcare Informatics and Data Analytics (plan, semester 1); Intelligent Systems (plan, semester 1)"
+          }
+        },
+        {
+          "code": "02-24-00101",
+          "name": "Linear Algebra",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 1",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00101",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              38
+            ],
+            "passage": "Course 02-24-00101: Linear Algebra. Credits: 3. Level 1. Prerequisites: none. Offered in: Business Analytics (plan, semester 1); College Core (core); Computing and Data Sciences (plan, semester 1); Cybersecurity (plan, semester 1); Healthcare Informatics and Data Analytics (plan, semester 1); Intelligent Systems (plan, semester 1); Media Analytics "
+          }
+        },
+        {
+          "code": "02-24-00104",
+          "name": "Introduction to Data Sciences",
+          "credits": 3,
+          "reason": "compulsory course; study plan semester 1",
+          "eligibility": "no prerequisites",
+          "warnings": [],
+          "evidence": {
+            "source": "course-02-24-00104",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              38
+            ],
+            "passage": "Course 02-24-00104: Introduction to Data Sciences. Credits: 3. Level 1. Prerequisites: none. Offered in: Business Analytics (plan, semester 1); College Core (core); Computing and Data Sciences (plan, semester 1); Cybersecurity (plan, semester 1); Healthcare Informatics and Data Analytics (plan, semester 1); Intelligent Systems (plan, semester 1); M"
+          }
+        }
+      ],
+      "total_credits": 15,
+      "rejected": [
+        {
+          "code": "02-24-99999",
+          "name": "unknown",
+          "reasons": [
+            "02-24-99999 is not in the knowledge base; it cannot be verified."
+          ],
+          "evidence": null
+        },
+        {
+          "code": "02-24-00205",
+          "name": "Machine Learning",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00109 Introduction to Artificial Intelligence.",
+            "[FICTIONAL sample policy] Level 2 course, student is level 1."
+          ],
+          "evidence": {
+            "source": "course-02-24-00205",
+            "pdf_pages": [
+              16,
+              19,
+              23,
+              26,
+              29,
+              32,
+              35,
+              40
+            ],
+            "passage": "Course 02-24-00205: Machine Learning. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Business Analytics (plan, semester 4); College Core (core); Computing and Data Sciences (plan, semester 4); Cybersecurity (plan, semester 4); Healthcare Informatics and Data Analytics (plan, semester 4); Intelli"
+          }
+        },
+        {
+          "code": "02-24-03201",
+          "name": "Smart Systems and Computational Intelligence",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00109 Introduction to Artificial Intelligence.",
+            "[FICTIONAL sample policy] Level 2 course, student is level 1."
+          ],
+          "evidence": {
+            "source": "course-02-24-03201",
+            "pdf_pages": [
+              25,
+              51
+            ],
+            "passage": "Course 02-24-03201: Smart Systems and Computational Intelligence. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 3).\nIntelligent systems and evolutionary algorithms, Computational intelligence, Intelligent behavior and nature-inspired algorithms: Genetic algor"
+          }
+        },
+        {
+          "code": "02-24-03301",
+          "name": "Intelligent Programming",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00105 Programming I, 02-24-00109 Introduction to Artificial Intelligence.",
+            "[FICTIONAL sample policy] Level 3 course, student is level 1."
+          ],
+          "evidence": {
+            "source": "course-02-24-03301",
+            "pdf_pages": [
+              26,
+              51
+            ],
+            "passage": "Course 02-24-03301: Intelligent Programming. Credits: 3. Level 3. Prerequisites: 02-24-00105 Programming I. Offered in: Intelligent Systems (plan, semester 5).\nPractical applications of AI techniques in Functional (Common LISP and/or Scheme) and Logic (Prolog) programming languages. Students gain practical experience through programming assignments"
+          }
+        },
+        {
+          "code": "02-24-03401",
+          "name": "AI Platforms",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00109 Introduction to Artificial Intelligence.",
+            "[FICTIONAL sample policy] Level 4 course, student is level 1."
+          ],
+          "evidence": {
+            "source": "course-02-24-03401",
+            "pdf_pages": [
+              27,
+              52
+            ],
+            "passage": "Course 02-24-03401: AI Platforms. Credits: 3. Level 4. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 7).\nFlow graphs, Dynamic computational graphs, AI platforms (Microsoft Azure Machine Learning, Google Cloud Prediction API), Frameworks: TensorFlow, PyTorch."
+          }
+        },
+        {
+          "code": "02-24-00109",
+          "name": "Introduction to Artificial Intelligence",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00103 Introduction to Computer Systems."
+          ],
+          "evidence": {
+            "source": "course-02-24-00109",
+            "pdf_pages": [
+              16,
+              18,
+              22,
+              25,
+              28,
+              31,
+              34,
+              39
+            ],
+            "passage": "Course 02-24-00109: Introduction to Artificial Intelligence. Credits: 3. Level 1. Prerequisites: 02-24-00103 Introduction to Computer Systems. Offered in: Business Analytics (plan, semester 2); College Core (core); Computing and Data Sciences (plan, semester 2); Cybersecurity (plan, semester 2); Healthcare Informatics and Data Analytics (plan, seme"
+          }
+        },
+        {
+          "code": "02-24-03204",
+          "name": "Neural Networks",
+          "reasons": [
+            "Unmet prerequisite (Article 13): 02-24-00109 Introduction to Artificial Intelligence.",
+            "[FICTIONAL sample policy] Level 2 course, student is level 1."
+          ],
+          "evidence": {
+            "source": "course-02-24-03204",
+            "pdf_pages": [
+              26,
+              51
+            ],
+            "passage": "Course 02-24-03204: Neural Networks. Credits: 3. Level 2. Prerequisites: 02-24-00109 Introduction to Artificial Intelligence. Offered in: Intelligent Systems (plan, semester 4).\nFundamentals of neural networks, Shallow neural networks, Fuzzy neural networks, Activation functions, Gradient descent, Forward and backpropagation, Vectorization."
+          }
+        }
+      ],
+      "flags": [
+        "2 credits of the desired load are still free.",
+        "Not checked: timetable / time slots (conflicts cannot be checked)",
+        "Not checked: which courses are actually offered this semester (only the recommended plan semester is given)",
+        "Not checked: an explicit minimum level per course (only prerequisites and the plan are given)",
+        "Registration needs the academic advisor's approval (Article 12)."
+      ],
+      "rules_used": [
+        {
+          "source": "rule-load_regular",
+          "article": 10,
+          "pdf_page": 9,
+          "text": "Credit load in Fall/Spring: minimum 12 credit hours (graduation cases may be excepted with committee proposal and faculty council approval). Maximum 19; may be raised to 21 for students with CGPA of at least 3.333, or for non-struggling students graduating in the final level."
+        },
+        {
+          "source": "rule-prerequisite",
+          "article": 13,
+          "pdf_page": 10,
+          "text": "A student may not register a course that has a prerequisite until the prerequisite has been passed."
+        },
+        {
+          "source": "rule-levels",
+          "article": 11,
+          "pdf_page": 10,
+          "text": "Student level by passed credit hours: Level 1 is 0-28, Level 2 is 29-64, Level 3 is 65-98, Level 4 is 99-140."
+        },
+        {
+          "source": "rule-advisor",
+          "article": 12,
+          "pdf_page": 10,
+          "text": "The academic advisor's opinion is advisory, but registration is only approved after the advisor agrees to the student's credit load."
+        }
+      ]
+    }
+  }
+}

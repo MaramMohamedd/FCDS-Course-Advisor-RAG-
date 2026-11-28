@@ -1,0 +1,5825 @@
+{
+  "02-24-00101": {
+    "code": "02-24-00101",
+    "name": "Linear Algebra",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 1,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 1,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 1,
+        "page": 34
+      }
+    ],
+    "description": "Systems of linear equations, Matrices, Determinants, Euclidean spaces, Linear combinations and linear span, Subspaces, Linear independence, Basis and dimension, Rank of a matrix, Inner products, Eigen values and Eigen vectors",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00102": {
+    "code": "02-24-00102",
+    "name": "Calculus",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 1,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 1,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 1,
+        "page": 34
+      }
+    ],
+    "description": "Functions and models, Limits and derivatives, Differentiation rules, Applications of differentiation, Integrals and applications of integration, Techniques of integration, Differential equations, Partial differential equations",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00103": {
+    "code": "02-24-00103",
+    "name": "Introduction to Computer Systems",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 1,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 1,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 1,
+        "page": 34
+      }
+    ],
+    "description": "Introduction to computer systems, Representation and manipulation of information, Machine level representation of programs, Introduction to computer organization, Memory hierarchy, System I/O, Introduction to computer networks.",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00104": {
+    "code": "02-24-00104",
+    "name": "Introduction to Data Sciences",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 1,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 1,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 1,
+        "page": 34
+      }
+    ],
+    "description": "Introduction to data science, Data science ecosystem, Data representation and manipulation, Tools for data scientists, Data analytics tracks, Case studies using R",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00105": {
+    "code": "02-24-00105",
+    "name": "Programming I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 1,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 1,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 1,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 1,
+        "page": 34
+      }
+    ],
+    "description": "Introduction to programming, Basic programming constructs, Branching and Iteration, Decomposition, Abstractions and Functions, Recursion, Structure types, Mutability, High order functions, Testing and debugging",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00106": {
+    "code": "02-24-00106",
+    "name": "Probability and Statistics I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 2,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 2,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 2,
+        "page": 34
+      }
+    ],
+    "description": "Sets, Techniques of counting, Probability spaces, Independence and dependence, Conditional probabilities, Random variables, Expectation, variance, and moments, Moment generating functions, Independence of random variables, Conditional expectation, Discrete and continuous distributions, Joint and marginal distributions",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00107": {
+    "code": "02-24-00107",
+    "name": "Discrete Structures",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 2,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 2,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 2,
+        "page": 34
+      }
+    ],
+    "description": "Sequences and Summations, Growth of functions, Logic and Predicates, Proof techniques, Recursive relations, Advanced counting techniques, Functions and Relations, Graph and Tree structures, Introduction to number theory: Groups, Rings, and Fields 37 | P age",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      38
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00108": {
+    "code": "02-24-00108",
+    "name": "Data Structures and Algorithms",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 2,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 2,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 2,
+        "page": 34
+      }
+    ],
+    "description": "Arrays, Linear lists, Queues, and Stacks, Tree structures and traversals, Dictionaries and Search trees, Heaps, Tries, Sorting and Searching, Hashing, Basic graph algorithms: Traversals, Minimum Spanning Trees, Shortest Paths",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00105"
+    ],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00109": {
+    "code": "02-24-00109",
+    "name": "Introduction to Artificial Intelligence",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00103"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 2,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 2,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 2,
+        "page": 34
+      }
+    ],
+    "description": "Reasoning, Intelligent agents, Knowledge representation techniques, Problem solving by searching, Constraint satisfaction problems, Logic programming, Uncertain knowledge and probabilistic reasoning, Planning, Applications",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00103"
+    ],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00110": {
+    "code": "02-24-00110",
+    "name": "Programming II",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 2,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 2,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 2,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 2,
+        "page": 34
+      }
+    ],
+    "description": "Object-oriented programming concepts, UML and requirement analysis, Object-oriented design, Encapsulation and information hiding, Separation of interface and implementation, Classes and objects, Methods, Members, Subclasses and inheritance, Polymorphism, Using an object-oriented programming language, Message passing, Operator overloading, Genericity, Programming using threads, Using APIs, Software design patterns.",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00105"
+    ],
+    "program_code": "0",
+    "level": 1,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00201": {
+    "code": "02-24-00201",
+    "name": "Probability and Statistics II",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00106"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 3,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 3,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 3,
+        "page": 34
+      }
+    ],
+    "description": "Normal distribution, Law of large numbers, Central limit theorem, Distributions derived from Normal distribution: Chi-squared, Student-t, and F distributions, Statistical estimation, Point estimation, Confidence intervals, Test of hypotheses, Fitting straight lines, Analysis of variance, Stochastic models, Poisson processes",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00106"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00202": {
+    "code": "02-24-00202",
+    "name": "Introduction to Databases",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 3,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 3,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 3,
+        "page": 34
+      }
+    ],
+    "description": "Information management concepts, Database systems concepts, Data modeling, The relational data model and Relational algebra, Logical database design, Normalization, Query languages, Query optimization, Physical database design, B trees and Indices, Transaction processing concepts, Concurrency control, Recovery, Recent trends in database systems",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": true
+  },
+  "02-24-00203": {
+    "code": "02-24-00203",
+    "name": "Numerical Computations",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 3,
+        "page": 18
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 22
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 3,
+        "page": 25
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 28
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 31
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 3,
+        "page": 34
+      }
+    ],
+    "description": "Matrix manipulation, Simultaneous linear equations and matrix inversion, Vector space and basis, Eigen values and Eigen vectors, Approximation of roots of equations, Error analysis and Numerical instability, Numerical differentiation and integration, Interpolation and Extrapolation, Least-square approximation, Differential equations",
+    "pages": [
+      16,
+      18,
+      22,
+      25,
+      28,
+      31,
+      34,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00101"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00204": {
+    "code": "02-24-00204",
+    "name": "Cloud Computing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 4,
+        "page": 19
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 23
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 4,
+        "page": 26
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 29
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 32
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 4,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to Cloud Computing, Cloud computing platforms and infrastructure, Parallel programming in the Cloud, Distributed storage systems, Virtualization, Cloud security, Cloud performance. 38 | P age",
+    "pages": [
+      16,
+      19,
+      23,
+      26,
+      29,
+      32,
+      35,
+      39
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00205": {
+    "code": "02-24-00205",
+    "name": "Machine Learning",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 4,
+        "page": 19
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 23
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 4,
+        "page": 26
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 29
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 32
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 4,
+        "page": 35
+      }
+    ],
+    "description": "Feature representation, Similarity, Dimensionality reduction, Supervised learning, Regression, Unsupervised learning, Evaluation, Fundamentals of neural networks (Feedforward and Backpropagation), Reinforcement learning, Applications.",
+    "pages": [
+      16,
+      19,
+      23,
+      26,
+      29,
+      32,
+      35,
+      40
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00206": {
+    "code": "02-24-00206",
+    "name": "Data Mining and Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "core",
+        "semester": null,
+        "page": 16
+      },
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 4,
+        "page": 19
+      },
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 23
+      },
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 4,
+        "page": 26
+      },
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 29
+      },
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 32
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 4,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to data mining, Data exploration and visualization, Data preprocessing, Classification: concepts, basic techniques and evaluation, advanced methods (support vector machines and Bayesian networks), Mining frequent patterns and associations: concepts, techniques and evaluation, Clustering: concepts, techniques, and evaluation, Selected advanced topics (text mining), Current trends in data mining.",
+    "pages": [
+      16,
+      19,
+      23,
+      26,
+      29,
+      32,
+      35,
+      40
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "0",
+    "level": 2,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00301": {
+    "code": "02-24-00301",
+    "name": "Software Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00110"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Concepts of software development, Software life cycle and process models, Software project management, Software tools and environments, Requirements engineering, Data and process modeling, Software design techniques, Software coding, Software verification and validation, Software evolution, Software reliability, Formal methods",
+    "pages": [
+      17,
+      40
+    ],
+    "desc_prerequisites": [
+      "02-24-00110"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00302": {
+    "code": "02-24-00302",
+    "name": "Systems Analysis and Design",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Introduction to systems analysis and design, Analysis and design tools, Advanced systems design concepts, Case studies and practical projects, Current trends in systems development",
+    "pages": [
+      17,
+      40
+    ],
+    "desc_prerequisites": [],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00303": {
+    "code": "02-24-00303",
+    "name": "Algorithm Design",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Asymptotic notations, Solving recursive relations, Basic analysis measures: Worst and average-case complexity bounds, Amortized analysis, Randomization, Fundamental design strategies: Divide-and-conquer, Dynamic programming, and Greedy methods, String algorithms, Geometric algorithms, Number-theoretic algorithms, Complexity classes, NP- complete problems, Approximation algorithms",
+    "pages": [
+      17,
+      40
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00304": {
+    "code": "02-24-00304",
+    "name": "Distributed Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00103",
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Parallel and distributed systems architecture models, Distributed communication and message passing (Case Studies: sockets, RPC, RMI, MPI), Distributed naming, Distributed file systems (Case Studies: Network File System, Andrew File System, Google File System), Distributed synchronization, Fault tolerance and recovery protocols, Consistency models (replication), Relaxed consistency ( Case Study: Dynamo), Distributed agreement (Case Study: Paxos), Web services, Example Case studies: MapReduce, Pig, Distributed GraphLab. 39 | P age",
+    "pages": [
+      17,
+      40
+    ],
+    "desc_prerequisites": [
+      "02-24-00103",
+      "02-24-00108"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00305": {
+    "code": "02-24-00305",
+    "name": "Mobile Programming",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Mobile application development frameworks, Design techniques, Methodologies for mobile application development, Android development w/ Java, iOS development w/ Swift, Using Native React, RESTful and Non-RESTful apps, Creating Web/Cloud services, Mobile sensors, Security and trust management, Privacy and ethics, Usability",
+    "pages": [
+      17,
+      41
+    ],
+    "desc_prerequisites": [
+      "02-24-00105"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00306": {
+    "code": "02-24-00306",
+    "name": "Web Programming",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      }
+    ],
+    "description": "Web fundamentals, Programming Languages for the Web, HTML Basics, Using HTML, Using CSS and templates, Basics of JavaScript, Programming with JavaScript, Introduction to front end programming, PHP, Django, AngularJS, React, responsive web design, Full stack state management, Security pitfalls and basic solutions",
+    "pages": [
+      17,
+      41
+    ],
+    "desc_prerequisites": [
+      "02-24-00105"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00307": {
+    "code": "02-24-00307",
+    "name": "Operating Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00103",
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 4,
+        "page": 35
+      }
+    ],
+    "description": "Overview of operating systems, Operating systems principles and structure, Processes and threads, Synchronization, Scheduling, Memory management and virtual memory, I/O device management, File systems, Virtual machines, System performance evaluation, Security and protection, Distributed operating systems, Case studies, Recent trends in operating systems",
+    "pages": [
+      17,
+      35,
+      41,
+      64
+    ],
+    "desc_prerequisites": [
+      "02-24-00103",
+      "02-24-00105"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": false
+  },
+  "02-24-00308": {
+    "code": "02-24-00308",
+    "name": "Computer Networks",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00103",
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "College Core",
+        "kind": "elective",
+        "semester": null,
+        "page": 17
+      },
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 5,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to network architecture, layering, and protocols, Principles of network applications and application layer protocols examples, Socket programming, Introduction to transport layer protocols: Principles of reliable data delivery (error control, congestion control, and flow control), TCP protocol, Introduction to the network layer: Network layer addressing, Routing and forwarding, Principles of routing algorithms",
+    "pages": [
+      17,
+      35,
+      41,
+      64
+    ],
+    "desc_prerequisites": [
+      "02-24-00103",
+      "02-24-00605"
+    ],
+    "program_code": "0",
+    "level": 3,
+    "home_program": "College Core",
+    "needs_review": true
+  },
+  "02-24-01201": {
+    "code": "02-24-01201",
+    "name": "Advanced Calculus",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00102"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 3,
+        "page": 18
+      }
+    ],
+    "description": "Sequences, Series, Absolute and conditional convergence, Tests of convergence, Power series and interval of convergence, Taylor's series, Differentiation and integration of power series, Vector algebra in R2 and R3, Dot product and cross product, Functions of several variables, Limits and continuity, Partial derivatives, Total differentials, Directional derivatives, Gradients of functions, Mean value theorem, Lagrange's multiplier method, Multiple integrals, Iterated integrals, Change of order of integration, Change of variable formula for multiple integrals.",
+    "pages": [
+      18,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00102"
+    ],
+    "program_code": "1",
+    "level": 2,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01202": {
+    "code": "02-24-01202",
+    "name": "Data Science Methodology",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00104"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 3,
+        "page": 18
+      }
+    ],
+    "description": "The data science framework, Business understanding, RFM modelling, Data collection and preparation, Structured and unstructured data, Cleaning and Exploration, Data visualization, Market basket analysis, Modeling, Evaluation, Feedback, Use cases.",
+    "pages": [
+      18,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00104"
+    ],
+    "program_code": "1",
+    "level": 2,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01203": {
+    "code": "02-24-01203",
+    "name": "Data Science Tools and Software",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105",
+      "02-24-00201",
+      "02-24-01202"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 4,
+        "page": 19
+      }
+    ],
+    "description": "Practical data handling and statistical tools, Applications using Python and R, Predictive data analysis software as SAS and Apache Spark, Other data analytics software tools, Use cases in Finance, Media, and Health.",
+    "pages": [
+      19,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00105",
+      "02-24-00201",
+      "02-24-01202"
+    ],
+    "program_code": "1",
+    "level": 2,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01204": {
+    "code": "02-24-01204",
+    "name": "Regression Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 4,
+        "page": 19
+      }
+    ],
+    "description": "Simple linear regression, Multiple regression, Model building and regression diagnostics, One and two factor analysis of variance, Analysis of covariance, Linear model as special case of generalized linear model.",
+    "pages": [
+      19,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 2,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01205": {
+    "code": "02-24-01205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 19
+      }
+    ],
+    "description": "",
+    "pages": [
+      19
+    ],
+    "desc_prerequisites": null,
+    "program_code": "1",
+    "level": 2,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01301": {
+    "code": "02-24-01301",
+    "name": "Stochastic Processes",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 5,
+        "page": 19
+      }
+    ],
+    "description": "Discrete-time Markov chains, Classification of states, Irreducibility, Periodicity, First passage times, Recurrence and transience, Convergence theorems and stationary distributions, Poisson process, Point process, Continuous time Markov chain, Birth and death processes, Martingale, Queuing models, Queuing theory.",
+    "pages": [
+      19,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01302": {
+    "code": "02-24-01302",
+    "name": "Design and Analysis of Experiments",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 5,
+        "page": 19
+      }
+    ],
+    "description": "Basic experimental designs, Analysis of one-way and two-way layout data, Multiple comparisons, Factorial designs, 2k-factorial designs, Blocking and confounding, Fractional factorial design and nested designs, Representation of results.",
+    "pages": [
+      19,
+      42
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01303": {
+    "code": "02-24-01303",
+    "name": "Data Visualization Tools",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-01202",
+      "02-24-01203"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 5,
+        "page": 19
+      }
+    ],
+    "description": "Introduction to Information visualization, Visualization tools, Design approaches for visualization, Statistical graphics for univariate, multivariate, temporal and spatial data, Basic 41 | P age design principles and critical evaluation of visual displays of data, Viewing transformations, Projections, Rendering techniques, Graphical software packages.",
+    "pages": [
+      19,
+      42,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-01202",
+      "02-24-01202"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": true
+  },
+  "02-24-01304": {
+    "code": "02-24-01304",
+    "name": "Data Computation and Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205",
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 6,
+        "page": 19
+      }
+    ],
+    "description": "Data storage platforms, Data manipulation, Data cleaning, Data analysis, Dimensionality reduction, Numerical methods for machine learning models, Cluster analysis, Principal component analysis, Kernel methods for pattern analysis, Sparse coding and dictionary learning, Recommendation systems",
+    "pages": [
+      19,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00205",
+      "02-24-00206"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01305": {
+    "code": "02-24-01305",
+    "name": "Survey Methodology",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 6,
+        "page": 19
+      }
+    ],
+    "description": "Planning of surveys, Questionnaire construction, Methods of data collection, Fieldwork procedures, Sources of errors, Basic ideas of sampling, Simple random sampling, Stratified, systematic, replicated, cluster and quota sampling, Sample size determination and cost.",
+    "pages": [
+      19,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01306": {
+    "code": "02-24-01306",
+    "name": "Computing Intensive Statistical Methods",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 6,
+        "page": 19
+      }
+    ],
+    "description": "Empirical distribution, Estimation of population distribution, General algorithm of bootstrap method, Bootstrap estimates of standard deviation and bias, Jack-knife method, Bootstrap confidence intervals, Empirical likelihood for the mean and parameters, Wilks theorem, EM algorithm.",
+    "pages": [
+      19,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01307": {
+    "code": "02-24-01307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 20
+      }
+    ],
+    "description": "",
+    "pages": [
+      20
+    ],
+    "desc_prerequisites": null,
+    "program_code": "1",
+    "level": 3,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01401": {
+    "code": "02-24-01401",
+    "name": "Big Data Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105",
+      "02-24-00205",
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 7,
+        "page": 20
+      }
+    ],
+    "description": "Basics of big data, Big data issues, Big data processing, Streaming big data, Web and social networks data, Classification of big data, Clustering of big data, Modeling big data, Predicting using models, Scaling traditional techniques, Use cases.",
+    "pages": [
+      20,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00105",
+      "02-24-00205",
+      "02-24-00206"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01402": {
+    "code": "02-24-01402",
+    "name": "Introduction to Social Networks",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 7,
+        "page": 20
+      }
+    ],
+    "description": "Introduction to online social networks computing, Theoretical foundation, Mathematical aspects, and applications of social computing, Impact of social networks, Evolution of social networks, Social influence analysis, Link prediction and analysis.",
+    "pages": [
+      20,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01403": {
+    "code": "02-24-01403",
+    "name": "Simulations",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105",
+      "02-24-00106"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 7,
+        "page": 20
+      }
+    ],
+    "description": "Pseudorandom number generation, Generating discrete and continuous random variables, Simulating discrete events, Statistical analysis of simulated data, Variance reduction, Markov Chain Monte Carlo methods, Selected topics in stochastic optimization.",
+    "pages": [
+      20,
+      43
+    ],
+    "desc_prerequisites": [
+      "02-24-00105",
+      "02-24-00106"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01404": {
+    "code": "02-24-01404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 7,
+        "page": 20
+      }
+    ],
+    "description": "An opportunity for the student to become closely associated with a professor in a research effort to develop research skills and technique and/or to develop a program of independent in depth study in a subject area in which the professor and the student have a common interest. 42 | P age",
+    "pages": [
+      20,
+      43
+    ],
+    "desc_prerequisites": [],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01405": {
+    "code": "02-24-01405",
+    "name": "Social Data Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00201",
+      "02-24-00205",
+      "02-24-01402"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 8,
+        "page": 20
+      }
+    ],
+    "description": "Social data analysis, Influence and centrality in social media, Information diffusion on networks, Topic modeling and sentiment analysis, Identifying social bots, and predicting behavior, Network analysis, Statistical methods for social data analytics, AI techniques for social data analytics.",
+    "pages": [
+      20,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00201",
+      "02-24-00205",
+      "02-24-01402"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01406": {
+    "code": "02-24-01406",
+    "name": "Distributed Data Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202",
+      "02-24-00204",
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 8,
+        "page": 20
+      }
+    ],
+    "description": "Introduction to distributed processing, Parallel computing, Distributed processing platforms, Data analysis using distributed processing platforms, Data mining algorithms in parallel, Case studies using parallel R or similar tools.",
+    "pages": [
+      20,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00202",
+      "02-24-00204",
+      "02-24-00206"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01407": {
+    "code": "02-24-01407",
+    "name": "Stream Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108",
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 8,
+        "page": 20
+      }
+    ],
+    "description": "Dealing with big data online, Data streaming, Implications and impacts, Streaming applications, Stream processing frameworks, Stream processing algorithms, Streaming SQL languages, Analytics while streaming.",
+    "pages": [
+      20,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00105",
+      "02-24-01201"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": true
+  },
+  "02-24-01408": {
+    "code": "02-24-01408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "plan",
+        "semester": 8,
+        "page": 20
+      }
+    ],
+    "description": "The students continue the study performed in the first semester.",
+    "pages": [
+      20,
+      44
+    ],
+    "desc_prerequisites": [],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01409": {
+    "code": "02-24-01409",
+    "name": "Convex Optimization",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00203",
+      "02-24-01201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Introduction to convex optimization, Basic concepts for convex functions and sub‐gradients, Gradient and sub‐gradient methods, Accelerated proximal gradient methods, Stochastic block coordinate descent methods, Lagrangian duals, Splitting algorithms and implementations.",
+    "pages": [
+      21,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00203",
+      "02-24-01201"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01410": {
+    "code": "02-24-01410",
+    "name": "Non-Linear and Combinatorial Optimization",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Optimization techniques for constrained unidimensional and multidimensional problems, Analysis techniques, Matching, Unimodular matrices, Matroids, Polyhedral aspects, Max- flows and min-cuts, Multicommodity flows, Heuristic techniques for hard optimization problems.",
+    "pages": [
+      21,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00108"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01411": {
+    "code": "02-24-01411",
+    "name": "Multivariate Statistical Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Distribution theory, Multivariate normal distribution, Hotelling's T2 and Wishart distributions, Inference on the mean and covariance, Principal components and canonical correlation, Factor analysis, Discrimination and classification. 43 | P age",
+    "pages": [
+      21,
+      44
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01412": {
+    "code": "02-24-01412",
+    "name": "Bayesian Statistics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Bayes' theorem, estimation, hypothesis testing, prior distributions, likelihood, predictive distributions. Bayesian computation: numerical approximation, posterior simulation and integration, Markov chain simulation, models and applications: hierarchical linear models, generalized linear models, multivariate models, mixture models, models for missing data",
+    "pages": [
+      21,
+      45
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01413": {
+    "code": "02-24-01413",
+    "name": "Data Compression Techniques",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Basics of information theory, Basic data compression techniques, Lossless and lossy compression, Huffman coding, LZW coding, Entropy coding, Text compression, Video and audio compression, Succinct data structures, Applications to the compression of real data sets (DNA sequences, biological time series, multimedia streams).",
+    "pages": [
+      21,
+      45
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01414": {
+    "code": "02-24-01414",
+    "name": "Concurrent Algorithms and Data Structures",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Mutual exclusion, Correctness conditions for concurrent datatypes, Foundations of shared memory, Synchronization methods, Implementing locks and monitors, Implementing concurrent datatypes, such as: linked lists, queues, counting and sorting networks, hash tables and skip lists.",
+    "pages": [
+      21,
+      45
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01415": {
+    "code": "02-24-01415",
+    "name": "Distributed Database Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Distributed database architectures, Distributed data storage and indexing, Distributed and parallel query processing/optimization, Distributed transaction management, Concurrency control in distributed database systems.",
+    "pages": [
+      21,
+      45
+    ],
+    "desc_prerequisites": [
+      "02-24-00202"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-01416": {
+    "code": "02-24-01416",
+    "name": "Advanced Database Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202"
+    ],
+    "offerings": [
+      {
+        "program": "Computing and Data Sciences",
+        "kind": "elective",
+        "semester": null,
+        "page": 21
+      }
+    ],
+    "description": "Transaction handling, Advanced and embedded SQL, Triggers and stored procedures, Client and server side applications, Efficient storing, accessing, securing and recovering of data, Advanced structures in relational, hybrid, and object oriented databases. 44 | P age",
+    "pages": [
+      21,
+      45
+    ],
+    "desc_prerequisites": [
+      "02-24-00202"
+    ],
+    "program_code": "1",
+    "level": 4,
+    "home_program": "Computing and Data Sciences",
+    "needs_review": false
+  },
+  "02-24-02201": {
+    "code": "02-24-02201",
+    "name": "Introduction to Business",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 22
+      }
+    ],
+    "description": "This course will expose you to business terminology, concepts, and current business practices. It will help students to establish a viable business vocabulary, foster critical and analytical thinking, and refine their business decision-making skills.",
+    "pages": [
+      22,
+      46
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 2,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02202": {
+    "code": "02-24-02202",
+    "name": "Accounting as an Information Systems",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 22
+      }
+    ],
+    "description": "This course focuses on accounting concepts, principles and theory with an emphasis on problems that arise in applying these concepts for external reporting purposes. Specific emphasis is placed on measurement of assets, liabilities, equities and income, as well as disclosure of additional information that may assist users understand the financial reports.",
+    "pages": [
+      22,
+      46
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 2,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02203": {
+    "code": "02-24-02203",
+    "name": "System Analysis & Design",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 23
+      }
+    ],
+    "description": "This course deal with planning the development of information systems through understanding and specifying in detail what a system should do and how the components of the system should be implemented and work together. System analysts solve business problems through analysing the requirements of information systems and designing such systems by applying analysis and design techniques. This course deals with the concepts, skills, methodologies, techniques, tools, and perspectives essential for systems analysts. The practical component of COMP 361 is object oriented and use-case driven, requiring students to go through the steps of system analysis and design to solve a real-life business problem.",
+    "pages": [
+      23,
+      46
+    ],
+    "desc_prerequisites": [
+      "02-24-00202"
+    ],
+    "program_code": "2",
+    "level": 2,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02204": {
+    "code": "02-24-02204",
+    "name": "Financial Planning and Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02201"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 23
+      }
+    ],
+    "description": "The course covers the concepts of cash flows, fund flow statements and the numerous financial ratios explained through cases and examples.",
+    "pages": [
+      23,
+      46
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 2,
+    "home_program": "Business Analytics",
+    "needs_review": true
+  },
+  "02-24-02205": {
+    "code": "02-24-02205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 23
+      }
+    ],
+    "description": "",
+    "pages": [
+      23
+    ],
+    "desc_prerequisites": null,
+    "program_code": "2",
+    "level": 2,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02301": {
+    "code": "02-24-02301",
+    "name": "Business Process Modeling and Integration",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02203"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 23
+      }
+    ],
+    "description": "This course will introduce the best-practice industry process modeling standards in order to equip the student with a solid understanding of practical tools and techniques for business processes modeling in preparation of analysis and improvement of business process performance. Business process modeling is essential to business management success and documenting all the processes aids communication throughout an organization. This has always been a key aspect of quality management programs, business process re-engineering and ongoing improvement approaches. 45 | P age",
+    "pages": [
+      23,
+      46
+    ],
+    "desc_prerequisites": [
+      "02-24-02201"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": true
+  },
+  "02-24-02302": {
+    "code": "02-24-02302",
+    "name": "Quantitative Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00102"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 23
+      }
+    ],
+    "description": "This course helps the student to quickly learn and review topics related to quantitative decision making in business. Related to the decision-making tools and models used by managers at every stage of product development and distribution",
+    "pages": [
+      23,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-00102"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02303": {
+    "code": "02-24-02303",
+    "name": "Data Warehousing & Business Intelligence",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 23
+      }
+    ],
+    "description": "This course will allow student to learn in a very simple way how to identify, design and develop analytical information systems, such as Business Intelligence with a descriptive analysis on data warehouses. They will be able to understand the problem of integration and predictive analysis of high volume of unstructured data (big data) with data mining and the Hadoop framework. Also, they can Create a data model Diagram through the Multidimensional Design from analytical business requirements and OLTP system. The course helps the student to know how to Create a physical database system, Extract, Transform and load data to a data- warehouse.",
+    "pages": [
+      23,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-00202"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02304": {
+    "code": "02-24-02304",
+    "name": "Data Visualization",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 23
+      }
+    ],
+    "description": "This course helps students to learn how to design and create data visualizations based on data available and tasks to be achieved. This process includes data modeling, data processing (such as aggregation and filtering), mapping data attributes to graphical attributes, and strategic visual encoding based on known properties of visual perception as well as the task(s) at hand. It also highlights the techniques for processing and manipulating information for the purpose of visualization and methods for evaluating information visualizations.",
+    "pages": [
+      23,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-00202"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02305": {
+    "code": "02-24-02305",
+    "name": "Enterprise Information Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02301"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 23
+      }
+    ],
+    "description": "This course aims to provide students with solid understanding of IT role at the enterprise. It is viewed as a combination of business management practice and technology. Course is intended to introduce current IT trends to future managers and develop practical skills in the field of decision support technologies, facilitates the application of knowledge of database- driven systems within a business context, and provides opportunities to gain knowledge of processes, tools and techniques involved in information management within an enterprise as well as database systems design and management.",
+    "pages": [
+      23,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-02301"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02306": {
+    "code": "02-24-02306",
+    "name": "Data Driven Marketing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 23
+      }
+    ],
+    "description": "This course focus on helping students define strategies and tactics to distil actionable insights from the data they have available and applying them to their marketing.",
+    "pages": [
+      23,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02307": {
+    "code": "02-24-02307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 23
+      }
+    ],
+    "description": "",
+    "pages": [
+      23
+    ],
+    "desc_prerequisites": null,
+    "program_code": "2",
+    "level": 3,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02401": {
+    "code": "02-24-02401",
+    "name": "Leadership and People Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 24
+      }
+    ],
+    "description": "This course is an introduction to the theory of people analytics, and is not intended to prepare learners to perform complex talent management data analysis. People analytics is a data- driven approach to managing people at work. For the first time in history, business leaders can make decisions about their people based on deep analysis of data rather than the traditional methods of personal relationships, decision making based on experience, and risk avoidance. 46 | P age",
+    "pages": [
+      24,
+      47
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02402": {
+    "code": "02-24-02402",
+    "name": "Data and IT Governance",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02201"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 24
+      }
+    ],
+    "description": "This course provides understanding of the IT Governance, its characteristics, and importance. Understand IT Governance elements and domains. And the IT Governance Frameworks.",
+    "pages": [
+      24,
+      48
+    ],
+    "desc_prerequisites": [
+      "02-24-02201"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02403": {
+    "code": "02-24-02403",
+    "name": "Information Retrieval",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 24
+      }
+    ],
+    "description": "This course introduces standard concepts in information retrieval such as documents, queries, collections, and relevance. It also covers the tasks of indexing, searching, and recalling data, particularly text or other unstructured forms. It has an important role to play in a large number of applications, digital libraries, office automation, internet and e-commerce. The aim of the course is to study theoretical aspects as well as implementation issues of classical and modern retrieval problems.",
+    "pages": [
+      24,
+      48
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02404": {
+    "code": "02-24-02404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 24
+      }
+    ],
+    "description": "An opportunity for the student to become closely associated with a professor in a research effort to develop research skills and technique and/or to develop a program of independent in depth study in a subject area in which the professor and the student have a common interest.",
+    "pages": [
+      24,
+      48
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02405": {
+    "code": "02-24-02405",
+    "name": "Text and Social Media Mining",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 24
+      }
+    ],
+    "description": "This course will cover the major techniques for mining and analyzing text data in social media to discover interesting patterns, extract useful knowledge, and support decision making, that can be generally applied to text data in any natural language with no or minimum human effort. Detailed analysis of text data requires understanding of natural language text, which is known to be a difficult task for computers. Also, it will learn the basic concepts, principles, and major algorithms in text mining and their potential applications.",
+    "pages": [
+      24,
+      48
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02406": {
+    "code": "02-24-02406",
+    "name": "Logistics and Supply Chain Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 24
+      }
+    ],
+    "description": "This course Learn fundamental concepts and the foundational skills for logistics and supply chain management from both analytical and practical perspectives. Students will learn how to develop and apply analytic tools, approaches, and techniques used in the design and operation of logistics systems and integrated supply chains. The material is taught from a managerial perspective, with an emphasis on where and how specific tools can be used to improve the overall performance and reduce the total cost of a supply chain. We place a strong emphasis on the development and use of fundamental mathematical models to illustrate the underlying concepts involved in both intra- and inter-company logistics operations.",
+    "pages": [
+      24,
+      48
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02407": {
+    "code": "02-24-02407",
+    "name": "Information Technology Laws and Ethics",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 24
+      }
+    ],
+    "description": "This course focuses on the regulatory framework that governs information technology within international and domestic settings. Also focuses on legal and regulatory aspects of the Internet and related technologies. It covers topics of concern to individuals as well as business 47 | P age and government, including protection of intellectual property in a digital environment, electronic contracts, computer and information security, and cybercrime.",
+    "pages": [
+      24,
+      48,
+      49
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02408": {
+    "code": "02-24-02408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02404"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 24
+      }
+    ],
+    "description": "The students continue the study performed in the first semester.",
+    "pages": [
+      24,
+      49
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": true
+  },
+  "02-24-02409": {
+    "code": "02-24-02409",
+    "name": "Human Computer Interaction",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02203"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course is an introductory course on human-computer interaction, covering the principles, techniques, and open areas of development in HCI. It provides a business-oriented approach to Human Computer Interaction (HCI). It merges theories and concepts with methods of design, evaluation, and implementation of any interactive business system such as enterprise resource planning (ERP), organizational decision support, project management, and other business applications. HCI combines educational and cognitive psychology, business administration, as well as ergonomics and computer science in designing the business system that can greatly increase productivity, help in decision making and gain marketing advantages. Students do not only study the theory and principles of HCI design, but also design an interactive system that enables the users to do tasks quickly and work in an environment of proficiency and satisfaction.",
+    "pages": [
+      24,
+      49
+    ],
+    "desc_prerequisites": [
+      "02-24-02203"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02410": {
+    "code": "02-24-02410",
+    "name": "Gamification and Games Development",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00110"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "In this course students will learn the basics of Gamification with a highly practical approach. They will especially focus on how to design gamified experiences in real life and gain knowledge in areas such as: game design, management, or education. Our main goal will be to understand and master the principles of gamification to design experiences that make things more fun and engaging.",
+    "pages": [
+      24,
+      49
+    ],
+    "desc_prerequisites": [
+      "02-24-00110"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02411": {
+    "code": "02-24-02411",
+    "name": "Technology Trends and Innovation",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course Looks at technology and innovation from the perspective of a chief information officer (CIO). Learn about cybersecurity and risk management, IT investments, and vendor management. Also helps learn the role of the CIO and prepare professionals for digital transformation skills at the intersection of business and technology.",
+    "pages": [
+      24,
+      49
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02412": {
+    "code": "02-24-02412",
+    "name": "GIS and Spatial Data Mining",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course constitutes an introduction to GIS and require no prior knowledge. By following this introduction to GIS you will quickly acquire the basic knowledge required to create spatial databases and identify trends and patterns in data so that users can extract hidden predictive information. 48 | P age",
+    "pages": [
+      24,
+      49
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02413": {
+    "code": "02-24-02413",
+    "name": "Managing Technology Projects",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course addresses project management in the context of IT projects, including software projects. It covers detailed topics of the basic concepts of IT project management, including initiating, planning, controlling, executing, and closing projects. This course is mainly designed to prepare IT project managers, novice or experienced, with project management skills needed to better manage IT projects.",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02414": {
+    "code": "02-24-02414",
+    "name": "Smart Cities and E-Government",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02402"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course provides students with the foundational elements of a smart city and to address the breadth of systems that comprise it as well as the Concepts, Methods and model of e- Governance. Case studies will be used to illustrate the approaches. The course is designed to build awareness of the potential for IT to improve the interactions between mankind in cities and the planet, and the potential for harm.",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [
+      "02-24-02402"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02415": {
+    "code": "02-24-02415",
+    "name": "Digital Transformation and Digital Economics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02402"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course helps students to get knowledge on how Internet, sharing economy, social networks, Big Data and mobile communications change global businesses and how to create value for humans and enterprises in the digital society. It introduces basic theory in digital economics, including value creation models, digital business models and market regulations. Students will examine key issues of the transformation of real economy into digital economy and examine the role of technology revolution in global economy, identify the components of digital economy’s ecosystem, review the regression analysis in order to better understand machine learning and artificial intelligence.",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [
+      "02-24-02402"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02416": {
+    "code": "02-24-02416",
+    "name": "Manufacturing Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course helps students to analyze big data to see what's important and take action when it matters. It introduces the power of internet of things in manufacturing and emphasizes the importance of Analytics to power the Internet of Things for a Connected Factory.",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [
+      "02-24-00206"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02417": {
+    "code": "02-24-02417",
+    "name": "Predictive Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00206",
+      "02-24-02204"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course introduces students to the statistical techniques that extend the ideas of regression analysis and how to build models for predicting categorical responses. It will take a “modern” approach applicable to managerial decision making in the presence of large data sets. The course is designed to allow future managers–both data scientists and not–to communicate effectively with the data science team within an organization. The course will also prepare the learner for a career in the field of data analytics.",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [
+      "02-24-00206",
+      "02-24-02204"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-02418": {
+    "code": "02-24-02418",
+    "name": "NLP and Semantic Analysis",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-02403"
+    ],
+    "offerings": [
+      {
+        "program": "Business Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 24
+      }
+    ],
+    "description": "This course is designed to give an introduction to the algorithms, techniques and software used in natural language processing (NLP). Their use will be illustrated by reference to existing applications, particularly speech understanding, information retrieval, machine translation and information extraction. The course will try to make clear both the capabilities and the limitations of these applications. 49 | P age",
+    "pages": [
+      24,
+      50
+    ],
+    "desc_prerequisites": [
+      "02-24-02403"
+    ],
+    "program_code": "2",
+    "level": 4,
+    "home_program": "Business Analytics",
+    "needs_review": false
+  },
+  "02-24-03201": {
+    "code": "02-24-03201",
+    "name": "Smart Systems and Computational Intelligence",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 3,
+        "page": 25
+      }
+    ],
+    "description": "Intelligent systems and evolutionary algorithms, Computational intelligence, Intelligent behavior and nature-inspired algorithms: Genetic algorithms, Swarm Intelligence and Colony optimization, Fuzzy logic: memberships, Reasoning, Fuzzy controllers, Neuro-Fuzzy networks",
+    "pages": [
+      25,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 2,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03202": {
+    "code": "02-24-03202",
+    "name": "Operations Research",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00106"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 3,
+        "page": 25
+      }
+    ],
+    "description": "Modeling techniques, Linear and integer programming, Introduction to non-linear optimization, Decision theory, Game theory, Queuing models, Markov chains",
+    "pages": [
+      25,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00106"
+    ],
+    "program_code": "3",
+    "level": 2,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03203": {
+    "code": "02-24-03203",
+    "name": "Pattern Recognition",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00106"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 4,
+        "page": 26
+      }
+    ],
+    "description": "Introduction to pattern recognition, Representation of features in multidimensional space as random vectors, Similarity and dissimilarity measures in feature space, Bayesian decision theory, Estimation and learning, Feature extraction and selection, Introduction to syntactic pattern recognition, Selected applications",
+    "pages": [
+      26,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00106"
+    ],
+    "program_code": "3",
+    "level": 2,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03204": {
+    "code": "02-24-03204",
+    "name": "Neural Networks",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 4,
+        "page": 26
+      }
+    ],
+    "description": "Fundamentals of neural networks, Shallow neural networks, Fuzzy neural networks, Activation functions, Gradient descent, Forward and backpropagation, Vectorization.",
+    "pages": [
+      26,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 2,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03205": {
+    "code": "02-24-03205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 26
+      }
+    ],
+    "description": "",
+    "pages": [
+      26
+    ],
+    "desc_prerequisites": null,
+    "program_code": "3",
+    "level": 2,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03301": {
+    "code": "02-24-03301",
+    "name": "Intelligent Programming",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 5,
+        "page": 26
+      }
+    ],
+    "description": "Practical applications of AI techniques in Functional (Common LISP and/or Scheme) and Logic (Prolog) programming languages. Students gain practical experience through programming assignments and projects",
+    "pages": [
+      26,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": true
+  },
+  "02-24-03302": {
+    "code": "02-24-03302",
+    "name": "Deep Learning",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03204"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 5,
+        "page": 26
+      }
+    ],
+    "description": "Auto-encoders, Convolutional neural networks, Recurrent neural networks (Hopfield - Boltzmann), Deep Neural Networks, Generative adversarial networks, Deep reinforcement learning, Tuning, Regularization, Applications",
+    "pages": [
+      26,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-03204"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03303": {
+    "code": "02-24-03303",
+    "name": "Modern Control Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 5,
+        "page": 26
+      }
+    ],
+    "description": "Introduction to discrete-time and digital systems, Sampling, Analysis and design of discrete- time systems, State variable approach, Stability, Controllability, Observability, Pole placement, Observers, Introduction to optimal control, Introduction to Intelligent control systems, Current trends in control, Introduction to Industrial control systems. 50 | P age",
+    "pages": [
+      26,
+      51
+    ],
+    "desc_prerequisites": [
+      "02-24-00101"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03304": {
+    "code": "02-24-03304",
+    "name": "Embedded Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03303"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 6,
+        "page": 26
+      }
+    ],
+    "description": "Introduction to computer architecture, Sensors, Actuators, Input-Output (I/O) modeling, I/O Interfacing, Microcontrollers, Real-time operating systems, Energy-aware design, Case studies and applications of embedded control systems, Recent trends and developments",
+    "pages": [
+      26,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-03303"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03305": {
+    "code": "02-24-03305",
+    "name": "Computer Vision",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 6,
+        "page": 26
+      }
+    ],
+    "description": "Image formation, Image filtering, Boundary detection, Hough transform, Local invariant features, Image segmentation, Object recognition, Camera calibration, Stereovision, Motion, Object detection, Applications",
+    "pages": [
+      26,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03306": {
+    "code": "02-24-03306",
+    "name": "AI Security Issues",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 6,
+        "page": 26
+      }
+    ],
+    "description": "Cybersecurity fundamentals, Effect of AI on cybersecurity issues, Trapdoors and malicious attacks for AI systems, Smart attacks by AI means",
+    "pages": [
+      26,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03307": {
+    "code": "02-24-03307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 26
+      }
+    ],
+    "description": "",
+    "pages": [
+      26
+    ],
+    "desc_prerequisites": null,
+    "program_code": "3",
+    "level": 3,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03401": {
+    "code": "02-24-03401",
+    "name": "AI Platforms",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 7,
+        "page": 27
+      }
+    ],
+    "description": "Flow graphs, Dynamic computational graphs, AI platforms (Microsoft Azure Machine Learning, Google Cloud Prediction API), Frameworks: TensorFlow, PyTorch.",
+    "pages": [
+      27,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03402": {
+    "code": "02-24-03402",
+    "name": "Internet of Things I",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03304"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 7,
+        "page": 27
+      }
+    ],
+    "description": "Fundamentals of the Internet of Things (IoT), Impact of IoT on society, Business process in IoT, the design and implementation of IoT devices as embedded systems, Hardware and software components for IoT, IoT node authentication, Developing smart cities, IoT security",
+    "pages": [
+      27,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-03304"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03403": {
+    "code": "02-24-03403",
+    "name": "Natural Language Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 7,
+        "page": 27
+      }
+    ],
+    "description": "Overview, Representation, Question answering, Summarization, Machine translation, Text classification, Word embedding, Language modeling and sequence tagging, Vector space models of semantics, Sequence to sequence tasks, Applications",
+    "pages": [
+      27,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-00205"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03404": {
+    "code": "02-24-03404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 7,
+        "page": 27
+      }
+    ],
+    "description": "An opportunity for the student to become closely associated with a professor in a research effort to develop research skills and technique and/or to develop a program of independent in depth study in a subject area in which the professor and the student have a common interest.",
+    "pages": [
+      27,
+      52
+    ],
+    "desc_prerequisites": [],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03405": {
+    "code": "02-24-03405",
+    "name": "Reinforcement Learning",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03202"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 8,
+        "page": 27
+      }
+    ],
+    "description": "Introduction to reinforcement learning, planning by dynamic programming, Markov decision process, Model-free prediction, Model-free control, Value function approximation, Policy gradient methods, Integrating learning and planning, Exploration and Exploitation, Case study: RL in classic games 51 | P age",
+    "pages": [
+      27,
+      52
+    ],
+    "desc_prerequisites": [
+      "02-24-03202"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03406": {
+    "code": "02-24-03406",
+    "name": "AI for Robotics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03304"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 8,
+        "page": 27
+      }
+    ],
+    "description": "Foundations and principles of robotic kinematics, Transformations, Forward kinematics, Inverse kinematics, Differential kinematics (Jacobians), Manipulability and basic equations of motion, Programming on robot arms, Applications, localization and mapping, Kalman filters.",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-03304"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03407": {
+    "code": "02-24-03407",
+    "name": "Visual Recognition",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03305"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 8,
+        "page": 27
+      }
+    ],
+    "description": "End-to-end models, Image classification, Localization and detection, Implementation, Training and debugging, Long/short term memory, Image captioning using deep learning.",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-03305"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03408": {
+    "code": "02-24-03408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "plan",
+        "semester": 8,
+        "page": 27
+      }
+    ],
+    "description": "The students continue the study performed in the first semester.",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03409": {
+    "code": "02-24-03409",
+    "name": "Speech Recognition",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00204"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Fundamentals of speech signals, Speech analysis, Acoustic phonetics, Noisy channel model, Hidden Markov model, Viterbi algorithm, Word error rate, Advanced decoding, Finite state transducers, GMM acoustic modeling and feature extraction, Neural network acoustic models, End-to-end neural network recognition, Environmental robustness, Applications",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-00204"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03410": {
+    "code": "02-24-03410",
+    "name": "Natural Language Understanding",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03403"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Lexical semantics, Distributed representations of meaning, Relation extraction, Semantic Parsing, Sentiment analysis, Dialogue agents",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-03403"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03411": {
+    "code": "02-24-03411",
+    "name": "Embedded Machine Learning",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205",
+      "02-24-03304"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Small footprint modes, Model compression and pruning, Sensors and sensor data properties, Wearable devices, Medical fitness and security applications, IoT applications",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-00205",
+      "02-24-03304"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03412": {
+    "code": "02-24-03412",
+    "name": "Intelligence Technology Trends",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "New trends in Intelligence technology.",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": null,
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03413": {
+    "code": "02-24-03413",
+    "name": "Internet of Things II",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03402"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Big data platforms for the IoT, Interoperability problem in the IoT context, Sustainability data and analytics in cloud-based M2M systems, MCC Edge Computing technology, Role of IoT in intelligent transportation systems, Wi-Fi and Bluetooth technology",
+    "pages": [
+      27,
+      53
+    ],
+    "desc_prerequisites": [
+      "02-24-03402"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03414": {
+    "code": "02-24-03414",
+    "name": "Knowledge-Base AI",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Introduction to knowledge-based AI and cognitive systems, Semantic networks, Generate & Test, Means-ends analysis, Problem reduction, Production systems, Common-sense 52 | P age reasoning, Learning: Learning by recording cases, Incremental concept learning, Classification, Version spaces & discrimination trees, Analogical reasoning: Case-based reasoning, Explanation-based learning, Analogical reasoning, Visuospatial reasoning: Constraint propagation, Visuospatial reasoning.",
+    "pages": [
+      27,
+      53,
+      54
+    ],
+    "desc_prerequisites": [
+      "02-24-00205"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03415": {
+    "code": "02-24-03415",
+    "name": "Virtual Reality",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04401"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Virtual Reality (VR) covers the architecture and design of current generation systems for creating 3D VR environments, Application/hardware architecture, Pipeline development, Geometric transformations in a 3D coordinate system, Geometry and pixel shading, Lighting systems, Texturing and VR development",
+    "pages": [
+      27,
+      54
+    ],
+    "desc_prerequisites": [
+      "02-24-04401"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-03416": {
+    "code": "02-24-03416",
+    "name": "Game Theory",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-03202"
+    ],
+    "offerings": [
+      {
+        "program": "Intelligent Systems",
+        "kind": "elective",
+        "semester": null,
+        "page": 27
+      }
+    ],
+    "description": "Introduction, The normal form, Payoffs, Strategies, Dominant strategies, Pure and mixed strategy Nash equilibria, Iterative removal of strictly dominated strategies, Mini-max strategies and the mini-max theorem for a zero-sum game, Correlated equilibria, Introduction to imperfect-information games, Mixed versus behavioral strategies. 53 | P age",
+    "pages": [
+      27,
+      54
+    ],
+    "desc_prerequisites": [
+      "02-24-03202"
+    ],
+    "program_code": "3",
+    "level": 4,
+    "home_program": "Intelligent Systems",
+    "needs_review": false
+  },
+  "02-24-04201": {
+    "code": "02-24-04201",
+    "name": "Data Driven Journalism",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 28
+      }
+    ],
+    "description": "This course is about using numbers to tell the best story possible. The course will introduce reporters to the practice of data journalism in a busy newsroom, showcasing the importance of telling a story and how tools can help you do it. Students would be expected to complete a data-driven journalism project as part of the course, working to discover and use the tools to fit the job — and turning it into a compelling story. Students will learn how to use big datasets, to open up public data and learn when data stories work (and when they don’t).",
+    "pages": [
+      28,
+      55
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 2,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04202": {
+    "code": "02-24-04202",
+    "name": "Digital Mass Communication",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 28
+      }
+    ],
+    "description": "This course surveys the basic factors affecting mass communication in the digital age, including: theories and models of communication, the relationship between mass media and society, technology, and trends in newspapers, radio, television, film, books, the Internet advertising, public relations, visual messages, media law, and ethics in cyberspace.",
+    "pages": [
+      28,
+      55
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 2,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04203": {
+    "code": "02-24-04203",
+    "name": "Digital Video Production",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 29
+      }
+    ],
+    "description": "This course will allow students to develop professional skills in video, film, and television pre- production, production, and post-production. Fundamentals of video production, including the techniques and the aesthetics of shooting, lighting, and editing will be covered. This class will introduce students to video camera operation, camera stabilization techniques, lighting, scripts and storyboarding, digital imaging, motion graphics software, importing/exporting graphics, movies, animations and sound effects into, or out of video editing software. The main focus of the class is dedicated to computer-based video editing.",
+    "pages": [
+      29,
+      55
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 2,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04204": {
+    "code": "02-24-04204",
+    "name": "News Editing and Blogging",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 29
+      }
+    ],
+    "description": "This course provides intensive training in the editing and preparation of newspaper copy, and the writing of headlines and page layout using computerized layout software. It covers local and wire copy, assembling and shaping the various elements of a news story. Students write and edit stories for the web. Students create and maintain a basic website or blog in which they archive articles they have written or edited. Students post news stories on the College newspaper website.",
+    "pages": [
+      29,
+      55
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 2,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04205": {
+    "code": "02-24-04205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 29
+      }
+    ],
+    "description": "",
+    "pages": [
+      29
+    ],
+    "desc_prerequisites": null,
+    "program_code": "4",
+    "level": 2,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04301": {
+    "code": "02-24-04301",
+    "name": "Image Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00203"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 29
+      }
+    ],
+    "description": "This course focuses on the theory and algorithms underlying a range of tasks including acquisition and formation, enhancement, segmentation, and representation. The course covers topics including image enhancement, high-dimensional spectral analysis, spatial and frequency domain linear image filtering, nonlinear image filtering, binary image processing, edge detection, image segmentation, feature extraction, and the basics of digital video processing. 54 | P age",
+    "pages": [
+      29,
+      55
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00203"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04302": {
+    "code": "02-24-04302",
+    "name": "Web Design and Search-Engine Optimization",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00105"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 29
+      }
+    ],
+    "description": "This course will teach you to optimize website content for the best possible search engine ranking. You'll learn the theory behind Google search and other search engine algorithms; you'll also build practical, real-world skills that you can apply to a career in digital marketing or online content development, including on-page and off-page optimization, optimizing for local and international audiences, conducting search-focused website audits, and aligning SEO with overall business strategies.",
+    "pages": [
+      29,
+      56
+    ],
+    "desc_prerequisites": [
+      "02-24-00101"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": true
+  },
+  "02-24-04303": {
+    "code": "02-24-04303",
+    "name": "Computer Audio",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 29
+      }
+    ],
+    "description": "This course objective is to provide computer programmers with a thorough understanding of sound and music - and of the digital representation of those phenomena - that will help them to program more effectively for sound and music applications. Digital audio and computer music are deep and complex subjects that require knowledge of other diverse fields such as: Acoustics and psychoacoustics, Cognitive science, Mathematics, Digital signal processing, User interface design, Music theory, and Music composition.",
+    "pages": [
+      29,
+      56
+    ],
+    "desc_prerequisites": [
+      "02-24-00108"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04304": {
+    "code": "02-24-04304",
+    "name": "Infographics and Data Visualization",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108",
+      "02-24-00203"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 29
+      }
+    ],
+    "description": "This course introduces the principles of the visual representation of information. It consists of a deep study of information graphics and digital visualizations and the use of charts, maps, diagrams and illustrations to tell stories. In this course, students will learn to create effective and beautiful graphical displays of evidence and to critically evaluate examples from print media and the Internet. Students will also analyse data on their own, evaluating and producing tables, charts and diagrams using a variety of basic desktop software, web tools and basic scripting and programming.",
+    "pages": [
+      29,
+      56
+    ],
+    "desc_prerequisites": [
+      "02-24-00108",
+      "02-24-00203"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04305": {
+    "code": "02-24-04305",
+    "name": "Natural Language Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 29
+      }
+    ],
+    "description": "The intent of the course is to present a fairly broad introduction to Natural Language Processing (NLP, a.k.a. computational linguistics), the study of computing systems that can process, understand, or communicate in human language. The primary focus of the course will be on understanding various NLP tasks, algorithms for effectively solving these problems, and methods for evaluating their performance. There will be a focus on statistical and neural- network learning algorithms that train on (annotated) text corpora to automatically acquire the knowledge needed to perform the task. Class lectures will discuss general issues as well as present abstract algorithms. Implemented versions of some of the algorithms will be provided in order to give a feel for how the systems discussed in class \"really work\" and allow for extensions and experimentation as part of the course projects.",
+    "pages": [
+      29,
+      56
+    ],
+    "desc_prerequisites": [
+      "02-24-00205"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04306": {
+    "code": "02-24-04306",
+    "name": "Media Processing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04301",
+      "02-24-04303"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 29
+      }
+    ],
+    "description": "This course teaches the fundamentals of media representation, storage, communication, and processing by digital means, with an emphasis on audio, still images, and video media. It includes an introduction to sampling theory and various representation techniques. Students will study basic signal and image processing and the manipulation of audio, images, and video content. Students will learn how to acquire, process, and organize multimedia information. 55 | P age",
+    "pages": [
+      29,
+      56
+    ],
+    "desc_prerequisites": [
+      "02-24-04301",
+      "02-24-04303"
+    ],
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04307": {
+    "code": "02-24-04307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 29
+      }
+    ],
+    "description": "",
+    "pages": [
+      29
+    ],
+    "desc_prerequisites": null,
+    "program_code": "4",
+    "level": 3,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04401": {
+    "code": "02-24-04401",
+    "name": "Computer Graphics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108",
+      "02-24-04304"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 30
+      }
+    ],
+    "description": "This course is a study of the hardware and software principles of interactive raster graphics. Topics include an introduction to the basic concepts, 2-D and 3-D modeling and transformations, viewing transformations, projections, rendering techniques, graphical software packages and graphics systems. Students will use a standard computer graphics API to reinforce concepts and study fundamental computer graphics algorithms. Students will have an appreciation of the history and evolution of computer graphics, both hardware and software and will have an understanding of 2D graphics and algorithms. Students will understand the concepts of and techniques used in 3D computer graphics, including viewing transformations, hierarchical modelling, color, lighting and texture mapping.",
+    "pages": [
+      30,
+      57
+    ],
+    "desc_prerequisites": [
+      "02-24-00108",
+      "02-24-04304"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04402": {
+    "code": "02-24-04402",
+    "name": "Digital Broadcasting",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00108",
+      "02-24-04203"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 30
+      }
+    ],
+    "description": "This course is designed to provide students with groundwork in various forms of media, including writing, videography, broadcasting, or public speaking. The course covers also digital television broadcasting systems, transmission of DTV signals via satellite, on cable and via terrestrial networks. System architecture, frequency bands, error protection coding, digital modulation techniques, useful bit rate, carrier-to-noise ratio, decoding techniques.",
+    "pages": [
+      30,
+      57
+    ],
+    "desc_prerequisites": [
+      "02-24-00108",
+      "02-24-04203"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04403": {
+    "code": "02-24-04403",
+    "name": "Audience research and analysis",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 30
+      }
+    ],
+    "description": "This course study how specific audiences perceive and process the media. Application to varied cultural products: films, television programs, advertising. Lectures will explore selected approaches to audience research with particular attention paid to digital contexts and virtual audiences. The primary focus of this course is the changes that are occurring within audience research due to the rise of digital media. Participants will encounter theoretical frameworks and methodologies suitable for digital and virtual environments and practice the collection and analysis of various forms of audience data and experiences. Participants will develop and communicate critical insight into the world of networked audience research.",
+    "pages": [
+      30,
+      57
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04404": {
+    "code": "02-24-04404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 30
+      }
+    ],
+    "description": "An opportunity for the student to become closely associated with a professor in a research effort to develop research skills and technique and/or to develop a program of independent in depth study in a subject area in which the professor and the student have a common interest.",
+    "pages": [
+      30,
+      57
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04405": {
+    "code": "02-24-04405",
+    "name": "Social Media Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205",
+      "02-24-04302"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 30
+      }
+    ],
+    "description": "This course provides learners with the foundational skills of social media listening including the creation of monitors and common social media metrics. Learners will be exposed to both the benefits and limitations of relying on social media data, methods of gathering data, methods in identifying trends in social data, and the theory of social networks. Moving beyond social media listening, this course shows learners how social media data can be used to provide insights into market structure and consumers’ perceptions of the brand. 56 | P age",
+    "pages": [
+      30,
+      57
+    ],
+    "desc_prerequisites": [
+      "02-24-00205",
+      "02-24-04302"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04406": {
+    "code": "02-24-04406",
+    "name": "Multimedia Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205",
+      "02-24-04306"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 30
+      }
+    ],
+    "description": "This course covers recent contributions in content-based indexing and retrieval, automatic or interactive multimedia data annotation, large-scale image analysis, video sematic search engines, video synopsis. The students would be trained to use machine learning and data mining techniques for video/image processing, speech/audio/text processing, and multimedia analytics.",
+    "pages": [
+      30,
+      58
+    ],
+    "desc_prerequisites": [
+      "02-24-00205",
+      "02-24-04306"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04407": {
+    "code": "02-24-04407",
+    "name": "Public opinion and E Surveys",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04403"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 30
+      }
+    ],
+    "description": "This course examines public opinion Politics and how to measure it. The course considers the nature of public opinion, survey methods, the role of polling in opinion expression, opinion formation, citizen knowledge, the role of media in shaping opinion, the effect of opinion on policy, and political polarization. The focus of the course will be on the opinions of citizens rather than public officials. We will cover how citizens structure their political opinions and what factors cause these opinions to change. Moreover, the course will evaluate the utility of various theoretical perspectives and methodological approaches used to study public opinion.",
+    "pages": [
+      30,
+      58
+    ],
+    "desc_prerequisites": [
+      "02-24-04403"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04408": {
+    "code": "02-24-04408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 30
+      }
+    ],
+    "description": "The students continue the study performed in the first semester.",
+    "pages": [
+      30,
+      58
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04409": {
+    "code": "02-24-04409",
+    "name": "Interactive Media",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course examines the history, aesthetics, and cultural implications of interactivity through media. Pursuing a spectrum of interactive avenues—cinematic, literary, artistic, virtual, ludic, communicative—we will consider the ways in which media work to mobilize creativity and extend individual and collective agency. Our exploration will involve critical analyses of media artifacts and the representation of the cultural effects of these artifacts in cinematic, online, and exhibitory contexts.",
+    "pages": [
+      30,
+      58
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04410": {
+    "code": "02-24-04410",
+    "name": "Online Journalism",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course focuses on the use of multimedia tools such as computers, internet, digital audio recorders, video recorders, cameras and GSM phones to tell stories and their effects on journalism’s role in society. It will also introduce you to the techniques of journalism in digital media and offer you conceptual tools with which to join the fray. The class will also include lectures on new-media themes, such as the security and ethical challenges of publishing online; the characteristics that distinguish news Web sites from print and broadcast media; and guidelines for doing research on the Internet.",
+    "pages": [
+      30,
+      58
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04411": {
+    "code": "02-24-04411",
+    "name": "Computational Photography",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04203",
+      "02-24-04301"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course is concerned with overcoming the limitations of traditional photography with computation: in optics, sensors, and geometry; and even in composition, style, and human interfaces. This advanced undergraduate course provides also a comprehensive overview of 57 | P age the state of the art in computational photography. At the start of the course, we will study modern image processing pipelines, including those encountered on mobile phone and DSLR cameras, and advanced image and video editing algorithms. Then we will proceed to learn about the physical and computational aspects of tasks such as 3D scanning, coded photography, light field imaging, time-of-flight imaging, VR/AR displays, and computational light transport.",
+    "pages": [
+      30,
+      58,
+      59
+    ],
+    "desc_prerequisites": [
+      "02-24-04203",
+      "02-24-04301"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04412": {
+    "code": "02-24-04412",
+    "name": "Computer Animations",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04401"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course is designed to provide students with an opportunity to continue building up their portfolio of digital work by focusing on the further study and exploration of computer animation. Students will increase their knowledge of the process of animation from initial concept and storyboarding through final rendering by using animation software and studying both traditional and digital animation techniques. Students will use animation software in the production of animated works and study the history of animation, the concepts of storyboarding, lip-synching, spacing and timing, and approach assignments as problem- solving activities.",
+    "pages": [
+      30,
+      59
+    ],
+    "desc_prerequisites": [
+      "02-24-04401"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04413": {
+    "code": "02-24-04413",
+    "name": "Video Game Design and Programming",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00110",
+      "02-24-04401"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course provides students with the opportunity to design, program, and create fully functional video games. The course will introduce basic programming and design skills that are essential to developing a video game. Topics covered are math, physics, level design, and computer programming. This course will instruct students on how to use problem solving in real world situations.",
+    "pages": [
+      30,
+      59
+    ],
+    "desc_prerequisites": [
+      "02-24-04401",
+      "02-24-00110"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04414": {
+    "code": "02-24-04414",
+    "name": "Virtual Reality",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-04401"
+    ],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "Virtual Reality (VR) covers the architecture and design of current generation systems for creating 3D VR environments. Topics included are application/hardware architecture, pipeline development, geometrical transformations in a 3D coordinate system, geometry and pixel shading, lighting systems, texturing and VR development. Students will be exposed to current VR technologies and next generation algorithms.",
+    "pages": [
+      30,
+      59
+    ],
+    "desc_prerequisites": [
+      "02-24-04401"
+    ],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-04415": {
+    "code": "02-24-04415",
+    "name": "Digital Media Forensics",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Media Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 30
+      }
+    ],
+    "description": "This course provides a sound educational foundation for the performance of professional activities within the digital forensics discipline which will enable students to: (1) develop a knowledge base about computer crime, digital evidence and technological investigations; (2) adopt a set of professional values; and (3) develop skills related to best practices in the field of digital forensics. Students will be prepared to engage in digital forensic analysis in public or private sector environments as digital forensics analysts or examiners, digital evidence technicians, consultants and expert witnesses, litigation support and e-discovery specialists, and members of incident response teams in cyber security. 58 | P age",
+    "pages": [
+      30,
+      59
+    ],
+    "desc_prerequisites": [],
+    "program_code": "4",
+    "level": 4,
+    "home_program": "Media Analytics",
+    "needs_review": false
+  },
+  "02-24-05201": {
+    "code": "02-24-05201",
+    "name": "Introduction to Epidemiology",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 31
+      }
+    ],
+    "description": "This course provides students with an understanding of the basic concepts, principles, and methods of epidemiology as applied to studies of both infectious and chronic diseases. It is also concerned with critical thinking, analytic skills, and application to clinical practice and research.",
+    "pages": [
+      31,
+      60
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 2,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05202": {
+    "code": "02-24-05202",
+    "name": "Anatomy and Physiology",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 3,
+        "page": 31
+      }
+    ],
+    "description": "This course provides students with the structure and function of the human body. Topics covered will include the basic organization of the body and major body systems, common anatomical terminology and the basic physiological processes of each system.",
+    "pages": [
+      31,
+      60
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 2,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05203": {
+    "code": "02-24-05203",
+    "name": "Pharmacology and Chemistry of Drugs",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 32
+      }
+    ],
+    "description": "The course is concerned with studying different pharmacological classes of drugs, their simple mechanisms of action. It also focuses on the molecular aspects that guide medicinal chemistry and the design and development of novel drugs.",
+    "pages": [
+      32,
+      60
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 2,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05204": {
+    "code": "02-24-05204",
+    "name": "Ethics & Regulations in Healthcare",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05203"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 4,
+        "page": 32
+      }
+    ],
+    "description": "This course provides students with a foundation of health law and ethics and reviews a wide variety of health care legal and ethical situations and dilemmas. The goals are to provide students with practical knowledge of health laws and ethics and their application in the real world of health care.",
+    "pages": [
+      32,
+      60
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 2,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": true
+  },
+  "02-24-05205": {
+    "code": "02-24-05205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 32
+      }
+    ],
+    "description": "",
+    "pages": [
+      32
+    ],
+    "desc_prerequisites": null,
+    "program_code": "5",
+    "level": 2,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05301": {
+    "code": "02-24-05301",
+    "name": "Neuroscience and Robotics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05202"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 32
+      }
+    ],
+    "description": "This course introduces students to robotics from a computational perspective based on understanding higher functions of the human brain, with the integration of neuroscience, and robotics.",
+    "pages": [
+      32,
+      60
+    ],
+    "desc_prerequisites": [
+      "02-24-05202"
+    ],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05302": {
+    "code": "02-24-05302",
+    "name": "Health Information Systems",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 32
+      }
+    ],
+    "description": "This course covers concepts and techniques for managing and maintaining manual and electronic health records. Topics include structure and use of health information including data collection and analysis, data sources/sets, archival systems, and quality and integrity of healthcare data. 59 | P age",
+    "pages": [
+      32,
+      60
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05303": {
+    "code": "02-24-05303",
+    "name": "Computer-Assisted Drug Design",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 5,
+        "page": 32
+      }
+    ],
+    "description": "This course covers the structure and target-based design, molecular modelling, quantum mechanics, drug likeness properties, QSAR and pharmacokinetic and dynamics using several software that are freely available.",
+    "pages": [
+      32,
+      61
+    ],
+    "desc_prerequisites": [
+      "02-24-05203"
+    ],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": true
+  },
+  "02-24-05304": {
+    "code": "02-24-05304",
+    "name": "National and International Healthcare Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05201"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 32
+      }
+    ],
+    "description": "The course aims to introduce the principles of health care organization and policy in a comparative perspective nationally and internationally, identify the key characteristics and components of health care systems, assess each health care system’s strengths and weaknesses, and discuss the recent health care reform efforts.",
+    "pages": [
+      32,
+      61
+    ],
+    "desc_prerequisites": [
+      "02-24-05201"
+    ],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05305": {
+    "code": "02-24-05305",
+    "name": "Health Policy & Economics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05201"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 32
+      }
+    ],
+    "description": "This course introduces students to the application of microeconomic principles to the study of individual health production & health insurance, the analysis of the health-care industry, and the evaluation of health policy.",
+    "pages": [
+      32,
+      61
+    ],
+    "desc_prerequisites": [
+      "02-24-05201"
+    ],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05306": {
+    "code": "02-24-05306",
+    "name": "Healthcare Market Analytics",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 6,
+        "page": 32
+      }
+    ],
+    "description": "The course investigates the role that marketing plays in the strategic management of health care organizations and identify and address marketing opportunities and problems using a variety of tools and strategies. The goal of the course is to provide students with a strong foundation of marketing principals and tools and techniques to develop a marketing plan for any health care organization.",
+    "pages": [
+      32,
+      61
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05307": {
+    "code": "02-24-05307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 32
+      }
+    ],
+    "description": "",
+    "pages": [
+      32
+    ],
+    "desc_prerequisites": null,
+    "program_code": "5",
+    "level": 3,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05401": {
+    "code": "02-24-05401",
+    "name": "E-health, Telehealth and Telemedicine",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 33
+      }
+    ],
+    "description": "This course provides students with an orientation to technology-based health promotion; introduces definitions and concepts relating to the use of telehealth in clinical and non-clinical health services. A range of clinical and non-clinical telehealth applications will be explored using case examples, while introducing relevant guidelines and technical standards.",
+    "pages": [
+      33,
+      61
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05402": {
+    "code": "02-24-05402",
+    "name": "Mathematical Modelling for Health",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00201"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 33
+      }
+    ],
+    "description": "This course covers the uses of different types of models to simulate health events, health outcomes and scenarios. The use of models will be applied to predictive modelling, simulation and decision analysis in various areas of medical care including preventive medicine, clinical practice and public health.",
+    "pages": [
+      33,
+      61
+    ],
+    "desc_prerequisites": [
+      "02-24-00201"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05403": {
+    "code": "02-24-05403",
+    "name": "Clinical & Medical Care Delivery",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 33
+      }
+    ],
+    "description": "This course gives an outline of the healthcare delivery process and operating procedures at primary, secondary and tertiary levels to provide a clear vision for students on the healthcare environment in which they are expected to operate and apply their informatics and analytics knowledge 60 | P age",
+    "pages": [
+      33,
+      61
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05404": {
+    "code": "02-24-05404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 7,
+        "page": 33
+      }
+    ],
+    "description": "This course is based around a group project that should apply the acquired learning and skills to the design, development, creation, use and maintenance of information systems for healthcare.",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05405": {
+    "code": "02-24-05405",
+    "name": "Computerized Disease Registries",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05202"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 33
+      }
+    ],
+    "description": "This course provides students with an overview of the function and use of computerized disease registries and outlines issues for consideration in obtaining registry software and integrating registry products into the routine work of the physician practice. It is intended to help physicians, clinics, and medical groups conduct their own assessments of these tools by offering practical information.",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [
+      "02-24-05202"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05406": {
+    "code": "02-24-05406",
+    "name": "Clinical Decision Support Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05402"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 33
+      }
+    ],
+    "description": "This course provides an overview of the background of Clinical Decision Support Systems (CDSS). Topics include: the design principles behind clinical decision support systems, mathematical foundations of the knowledge-based systems and pattern recognition systems, clinical vocabularies, legal and ethical issues, patient centered clinical decision support systems, and the applications of clinical decision support systems in clinical practice.",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [
+      "02-24-05402"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05407": {
+    "code": "02-24-05407",
+    "name": "Health Psychology",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 33
+      }
+    ],
+    "description": "This course examines the relationships of social, biological, behavioural and cognitive variables to health. It covers those aspects of the social environment that influence health and illness outcomes including the interactions amongst family members and between healthcare consumers and healthcare providers. Risk factors for health-compromising behaviours are also discussed including strategies for their modification.",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05408": {
+    "code": "02-24-05408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "plan",
+        "semester": 8,
+        "page": 33
+      }
+    ],
+    "description": "This course will focus on analytics of healthcare applications where the student should present a project that demonstrates their readiness for the job market in healthcare informatics.",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05409": {
+    "code": "02-24-05409",
+    "name": "Radiation Physics",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 33
+      }
+    ],
+    "description": "This course covers basic principles of radiation physics: radioactivity, the physics of ionizing radiation, radiation dosimetry, imaging equipment, radiation therapy equipment and radiation detectors. The course will include lectures and demonstrations of clinical equipment applications 61 | P age",
+    "pages": [
+      33,
+      62
+    ],
+    "desc_prerequisites": [],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05410": {
+    "code": "02-24-05410",
+    "name": "Cellular & Molecular Biology",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05202"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 33
+      }
+    ],
+    "description": "This course covers the mechanisms with which cells execute fundamental behaviors. Topics include signal transduction, cell cycle progression, cell growth, cell death, cancer biology, cytoskeletal polymers and motors, cell motility, and cell polarity. Molecular biology component covers nucleic acid structure, function and mutation, the human genome and proteomics. This will be directed towards providing the student with a platform for bioinformatics.",
+    "pages": [
+      33,
+      63
+    ],
+    "desc_prerequisites": [
+      "02-24-05202"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05411": {
+    "code": "02-24-05411",
+    "name": "Radiation Biology",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05401",
+      "02-24-05402"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 33
+      }
+    ],
+    "description": "This course covers basic principles of radiation biology: factors that modify radiation response; linear energy transfer; relative biological effectiveness; tissue radiosensitivity; time-dose and fractionation; radiobiological modelling.",
+    "pages": [
+      33,
+      63
+    ],
+    "desc_prerequisites": [
+      "02-24-05401",
+      "02-24-05402"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05412": {
+    "code": "02-24-05412",
+    "name": "Pathophysiology & Lab Data",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05202"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 33
+      }
+    ],
+    "description": "This course is designed to give the student a clear view of the health and disease process and the results of laboratory investigations and laboratory equipment function to allow the student to assimilate this information into informatics applications.",
+    "pages": [
+      33,
+      63
+    ],
+    "desc_prerequisites": [
+      "02-24-05202"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-05413": {
+    "code": "02-24-05413",
+    "name": "Principles of Biochemistry",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-05202"
+    ],
+    "offerings": [
+      {
+        "program": "Healthcare Informatics and Data Analytics",
+        "kind": "elective",
+        "semester": null,
+        "page": 33
+      }
+    ],
+    "description": "This course will give the student a basic idea of the chemical processes of the body metabolism and how they reflect on health and disease. This information will be geared towards providing the students with a first stepping stone to understanding bioinformatics applications and interpretation. 62 | P age",
+    "pages": [
+      33,
+      63
+    ],
+    "desc_prerequisites": [
+      "02-24-05202"
+    ],
+    "program_code": "5",
+    "level": 4,
+    "home_program": "Healthcare Informatics and Data Analytics",
+    "needs_review": false
+  },
+  "02-24-06201": {
+    "code": "02-24-06201",
+    "name": "Introduction to Cybersecurity",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 3,
+        "page": 34
+      }
+    ],
+    "description": "Introduction to information security, need for security, Legal, ethical, and professional issues in information security, Risk management, Planning for security, Security technologies, and Wireless security technologies, Overview of Cryptography, Security and personnel information security maintenance.",
+    "pages": [
+      34,
+      64
+    ],
+    "desc_prerequisites": [],
+    "program_code": "6",
+    "level": 2,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06202": {
+    "code": "02-24-06202",
+    "name": "Number Theory",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00101",
+      "02-24-00106"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 3,
+        "page": 34
+      }
+    ],
+    "description": "Primes, Divisibility and the fundamental theorem of arithmetic greatest common divisor (GCD), Euclidean algorithm congruences, Chinese remainder theorem, Hensel's lemma, Primitive roots, Quadratic residues and reciprocity arithmetic functions, Diophantine equations, Continued fractions.",
+    "pages": [
+      34,
+      64
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00106"
+    ],
+    "program_code": "6",
+    "level": 2,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06203": {
+    "code": "02-24-06203",
+    "name": "Cryptography",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-06201",
+      "02-24-06202"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 4,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to cryptography, Encryption/decryption, Sender authentication, Data integrity, non-repudiation, Attack classification (cipher text-only, known plaintext, chosen plaintext, chosen cipher text), Computational security, Symmetric Ciphers, Asymmetric Ciphers, Key management, Message integrity, Digital Signatures, Digital rights management, and Zero- knowledge protocols.",
+    "pages": [
+      35,
+      64
+    ],
+    "desc_prerequisites": [
+      "02-24-06202",
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 2,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06205": {
+    "code": "02-24-06205",
+    "name": "Field Training I",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 35
+      }
+    ],
+    "description": "",
+    "pages": [
+      35
+    ],
+    "desc_prerequisites": null,
+    "program_code": "6",
+    "level": 2,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06302": {
+    "code": "02-24-06302",
+    "name": "Operating Systems Security",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00307",
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 5,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to Operating Systems Security, File system security, Access control mechanisms, memory protections, Interprocess communication vulnerabilities, User and kernel mode securities, Hardware mechanisms, Virtualization, Mobile operating system security. 63 | P age",
+    "pages": [
+      35,
+      64
+    ],
+    "desc_prerequisites": [
+      "02-24-00307",
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06303": {
+    "code": "02-24-06303",
+    "name": "Secure Software Development",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00110",
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 5,
+        "page": 35
+      }
+    ],
+    "description": "Fundamental design principles including least privilege, open design, and abstraction, Security specification requirements and their role in design, Implementation issues, Static and dynamic testing, Configuring and patching, and Development and testing ethics.",
+    "pages": [
+      35,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00110",
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06304": {
+    "code": "02-24-06304",
+    "name": "Computer and Network Security",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00308",
+      "02-24-06203"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 6,
+        "page": 35
+      }
+    ],
+    "description": "Introduction to Computer and Network Security, exploits and defences, Web security issues and defense mechanisms, Network protocols security issues and defense tools, Privacy preserving protocols, Data link layer security, Security of mobile platforms.",
+    "pages": [
+      35,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00308",
+      "02-24-06203"
+    ],
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06305": {
+    "code": "02-24-06305",
+    "name": "Data Integrity and Authentication",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202",
+      "02-24-06203"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 6,
+        "page": 35
+      }
+    ],
+    "description": "Concepts of authentication and authorization, Authentication techniques and their strengths and weaknesses, Password attack techniques, Password storage techniques, Data leak prevention techniques, Access control techniques and security of data centers.",
+    "pages": [
+      35,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00202",
+      "02-24-06203"
+    ],
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06306": {
+    "code": "02-24-06306",
+    "name": "Information Security Management",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202",
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 6,
+        "page": 35
+      }
+    ],
+    "description": "Overview of current information security management standards and practices, Basic micro and macro theory of information security, Introduction to risk, Threat and vulnerability modelling, Overview of security planning and incident management, Legal and ethical aspects of information and privacy management.",
+    "pages": [
+      35,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00202",
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06307": {
+    "code": "02-24-06307",
+    "name": "Field Training II",
+    "credits": 2,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": "summer",
+        "page": 36
+      }
+    ],
+    "description": "",
+    "pages": [
+      36
+    ],
+    "desc_prerequisites": null,
+    "program_code": "6",
+    "level": 3,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06401": {
+    "code": "02-24-06401",
+    "name": "Social Network Computing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00308",
+      "02-24-06203"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 7,
+        "page": 36
+      }
+    ],
+    "description": "Introduction to online social networks computing, Theoretical foundation, Mathematical aspects, and applications of social computing, Network structure, Community structure, Social influence analysis, Link prediction and analysis, Privacy and security in social networks.",
+    "pages": [
+      36,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00308",
+      "02-24-06203"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06402": {
+    "code": "02-24-06402",
+    "name": "Security of Distributed Systems",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00307",
+      "02-24-00308",
+      "02-24-06203"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 7,
+        "page": 36
+      }
+    ],
+    "description": "Threats of distributed systems, Protection mechanisms against distributed systems attacks, Foundation for designing and developing secure distributed systems, Evaluating the security of existing solutions, Standards, Security protocols, Technologies, and cryptographic mechanisms for securing modern distributed systems, Common mistakes leading to insecurities in distributed systems.",
+    "pages": [
+      36,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-00308",
+      "02-24-00307",
+      "02-24-06203"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06403": {
+    "code": "02-24-06403",
+    "name": "Human Security",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 7,
+        "page": 36
+      }
+    ],
+    "description": "Identification and authentication of people and devices, Identity management, Types of social engineering attacks, Detection and mitigation of social engineering attacks, Awareness and understanding, Social behavioral privacy and security, and Personal data privacy and security. 64 | P age",
+    "pages": [
+      36,
+      65
+    ],
+    "desc_prerequisites": [
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06404": {
+    "code": "02-24-06404",
+    "name": "Project I",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 7,
+        "page": 36
+      }
+    ],
+    "description": "An opportunity for the student to become closely associated with a professor in a research effort to develop research skills and technique and/or to develop a program of independent in-depth study in a subject area in which the professor and the student have a common interest.",
+    "pages": [
+      36,
+      66
+    ],
+    "desc_prerequisites": [],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06405": {
+    "code": "02-24-06405",
+    "name": "Cybersecurity Risk Management",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00205",
+      "02-24-00206",
+      "02-24-06306"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 8,
+        "page": 36
+      }
+    ],
+    "description": "Principles of risk management and its three key elements: risk analysis, risk assessment and risk mitigation. Risk level of security related threats and vulnerabilities, Cost-benefit analysis and business impact analysis, Qualitative and quantitative frameworks for assessing information security risk, Quantitative framework with data mining and machine learning approaches, Data-driven risk analytics, Intersection of information security, big data and artificial intelligence, Case studies.",
+    "pages": [
+      36,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-00205",
+      "02-24-00206",
+      "02-24-06306"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06406": {
+    "code": "02-24-06406",
+    "name": "Digital Forensics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00307",
+      "02-24-00308"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 8,
+        "page": 36
+      }
+    ],
+    "description": "Introduction to digital forensics, Limits and types of tools of digital forensics, Investigatory process, Acquisition and preservation of evidence, Evidence analysis techniques, Presentation of results, Authentication of evidence, Mobile forensics.",
+    "pages": [
+      36,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-00308",
+      "02-24-00307"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06407": {
+    "code": "02-24-06407",
+    "name": "Law and Cybersecurity",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 8,
+        "page": 36
+      }
+    ],
+    "description": "Data security law, Legal aspects of software development, Sensitive personal data, Human security factors, Privacy laws, Ethics and compliance, Cross borders privacy and data security laws.",
+    "pages": [
+      36,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06408": {
+    "code": "02-24-06408",
+    "name": "Project II",
+    "credits": 3,
+    "prerequisites": [],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "plan",
+        "semester": 8,
+        "page": 36
+      }
+    ],
+    "description": "The students continue the study performed in the first semester.",
+    "pages": [
+      36,
+      66
+    ],
+    "desc_prerequisites": null,
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06409": {
+    "code": "02-24-06409",
+    "name": "AI Security Issues",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00109"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Cybersecurity fundamentals, Effect of AI on cybersecurity issues, Trapdoors and malicious attacks for AI systems, Smart attacks by AI means",
+    "pages": [
+      37,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-00109"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06410": {
+    "code": "02-24-06410",
+    "name": "Proactive Computer Security",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00110",
+      "02-24-06201"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Information sharing and threat intelligence, Penetration testing methodology, Common penetration testing Tools, Proactive computer security management.",
+    "pages": [
+      37,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-00110",
+      "02-24-06201"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06411": {
+    "code": "02-24-06411",
+    "name": "Software Security Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00301",
+      "02-24-06303"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Introduction to software security engineering, SQL injection, cross-site scripting, Request forgery, Clickjacking, Threat modeling, Session management, Authentication and identity, Security models. 65 | P age",
+    "pages": [
+      37,
+      66
+    ],
+    "desc_prerequisites": [
+      "02-24-00301",
+      "02-24-06303"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06412": {
+    "code": "02-24-06412",
+    "name": "Blockchain and Security of Blockchain",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00202",
+      "02-24-00308"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Introduction to blockchains and cryptocurrencies, Distributed ledger technologies, Trust and vulnerabilities, Consensus mechanisms, Basics of contract law, Smart contracts, Regulations and laws of blockchains, Security of blockchains.",
+    "pages": [
+      37,
+      67
+    ],
+    "desc_prerequisites": [
+      "02-24-00202",
+      "02-24-00308"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06413": {
+    "code": "02-24-06413",
+    "name": "Cloud Computing Security",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00204",
+      "02-24-06203"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Introduction to cloud computing security, Virtualization security related issues and threats, Access control, Identity management, Denial of service, Account and service hijacking, Secure APIs, Forensics, Regulatory compliance, Trusthworthy computing, Secure computation.",
+    "pages": [
+      37,
+      67
+    ],
+    "desc_prerequisites": [
+      "02-24-00204",
+      "02-24-06203"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06414": {
+    "code": "02-24-06414",
+    "name": "Social Networks Analytics",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-06205",
+      "02-24-00101",
+      "02-24-00201",
+      "02-24-06401"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Social data analysis, influence and centrality in social media, information diffusion on networks, topic modeling and sentiment analysis, identifying social bots, and predicting behavior, Network analysis, Statistical methods for social data analytics, AI techniques for social data analytics, Advanced security and privacy issues in social networks.",
+    "pages": [
+      37,
+      67
+    ],
+    "desc_prerequisites": [
+      "02-24-00101",
+      "02-24-00201",
+      "02-24-00205",
+      "02-24-06401"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": true
+  },
+  "02-24-06415": {
+    "code": "02-24-06415",
+    "name": "Internet of Things",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00308"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Fundamentals of the Internet of Things (IoT), Standards and Protocols of IoT, Impact of IoT on society, IoT node authentication, IoT security platforms.",
+    "pages": [
+      37,
+      67
+    ],
+    "desc_prerequisites": [
+      "02-24-00308"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  },
+  "02-24-06416": {
+    "code": "02-24-06416",
+    "name": "Mobile Computing",
+    "credits": 3,
+    "prerequisites": [
+      "02-24-00308"
+    ],
+    "offerings": [
+      {
+        "program": "Cybersecurity",
+        "kind": "elective",
+        "semester": null,
+        "page": 37
+      }
+    ],
+    "description": "Introduction to mobile computing, Mobile technologies and architecture, Wireless communication technologies, Mobile application development technologies and challenges, Application environment, Mobile user interfacing and interaction, Mobile sensors and sensors programming, Distributed computing issues, Security issues. 66 | P age",
+    "pages": [
+      37,
+      67
+    ],
+    "desc_prerequisites": [
+      "02-24-00308"
+    ],
+    "program_code": "6",
+    "level": 4,
+    "home_program": "Cybersecurity",
+    "needs_review": false
+  }
+}
